@@ -2313,6 +2313,54 @@ function renderPetOverview() {
 }
 
 // ---- 装备系统 ----
+
+// 装备类型顺序: 与 装备表.xlsx → EquipType 子表(装备部位 1→10) 一致
+// 法杖/长剑/魔典(武器) → 头盔/胸甲/裤子/鞋子/手套(防具) → 礼花/耳环/项链/戒指(饰品)
+const EQUIP_TYPE_ORDER = ['法杖', '长剑', '魔典', '头盔', '胸甲', '裤子', '鞋子', '手套', '礼花', '耳环', '项链', '戒指'];
+
+// 装备类型图标与颜色 (装备表全部类型; 未收录的类型回退到「未分类」)
+const EQUIP_TYPE_STYLES = {
+    '法杖': { icon: '🔮', color: '#9b59b6' },
+    '长剑': { icon: '⚔️', color: '#e74c3c' },
+    '魔典': { icon: '📖', color: '#5dade2' },
+    '头盔': { icon: '⛑️', color: '#3498db' },
+    '胸甲': { icon: '🛡️', color: '#27ae60' },
+    '裤子': { icon: '👖', color: '#16a085' },
+    '鞋子': { icon: '👢', color: '#f39c12' },
+    '手套': { icon: '🧤', color: '#e67e22' },
+    '礼花': { icon: '🎉', color: '#e91e63' },
+    '耳环': { icon: '💎', color: '#00bcd4' },
+    '项链': { icon: '📿', color: '#1abc9c' },
+    '戒指': { icon: '💍', color: '#f1c40f' },
+    '未分类': { icon: '📦', color: '#95a5a6' }
+};
+
+function getEquipTypeStyle(type) {
+    return EQUIP_TYPE_STYLES[type] || EQUIP_TYPE_STYLES['未分类'];
+}
+
+// 按装备表部位顺序排序; 表中没有的类型(新增/异常数据)排在其后, 彼此按名称排序
+function sortEquipTypes(types) {
+    return (types || []).slice().sort((a, b) => {
+        const ia = EQUIP_TYPE_ORDER.indexOf(a);
+        const ib = EQUIP_TYPE_ORDER.indexOf(b);
+        const ka = ia < 0 ? EQUIP_TYPE_ORDER.length : ia;
+        const kb = ib < 0 ? EQUIP_TYPE_ORDER.length : ib;
+        if (ka !== kb) return ka - kb;
+        return String(a).localeCompare(String(b), 'zh-Hans-CN');
+    });
+}
+
+// 类型分组的 DOM id (类型名可能含特殊字符, 统一转下划线)
+function equipTypeSafeName(type) {
+    return String(type).replace(/[^a-zA-Z0-9\u4e00-\u9fa5]/g, '_');
+}
+
+// 最近一次渲染的装备列表 (类型索引的数量统计依据)
+let _equipViewData = null;
+// 类型索引当前高亮的类型 (类型下拉筛选优先, 其次为最近点击的索引项)
+let _activeEquipType = '';
+
 function renderEquipment(filteredData) {
     const grid = document.getElementById('equipmentGrid');
     if (!grid) return;
@@ -2326,6 +2374,8 @@ function renderEquipment(filteredData) {
             </div>
         `;
         document.getElementById('equipmentTotalCount').textContent = equipmentData.length;
+        _equipViewData = data;
+        updateEquipmentTypeIndex();
         return;
     }
 
@@ -2337,20 +2387,8 @@ function renderEquipment(filteredData) {
         typeGroups[type].push(eq);
     });
 
-    // 装备类型图标和颜色
-    const typeStyles = {
-        '法杖': { icon: '🔮', color: '#9b59b6' },
-        '长剑': { icon: '⚔️', color: '#e74c3c' },
-        '头盔': { icon: '⛑️', color: '#3498db' },
-        '胸甲': { icon: '🛡️', color: '#27ae60' },
-        '鞋子': { icon: '👢', color: '#f39c12' },
-        '手套': { icon: '🧤', color: '#e67e22' },
-        '项链': { icon: '📿', color: '#1abc9c' },
-        '未分类': { icon: '📦', color: '#95a5a6' }
-    };
-
-    grid.innerHTML = Object.keys(typeGroups).sort().map(type => {
-        const style = typeStyles[type] || typeStyles['未分类'];
+    grid.innerHTML = sortEquipTypes(Object.keys(typeGroups)).map(type => {
+        const style = getEquipTypeStyle(type);
         const equips = typeGroups[type];
         const cards = equips.map(eq => {
         const effects = (eq.effects || []).filter(e => e.refId);
@@ -2407,7 +2445,7 @@ function renderEquipment(filteredData) {
         `;
         }).join('');
 
-        const safeType = type.replace(/[^a-zA-Z0-9\u4e00-\u9fa5]/g, '_');
+        const safeType = equipTypeSafeName(type);
         return `
             <div class="equipment-type-group expanded" id="equip-type-group-${safeType}">
                 <div class="equipment-type-header" style="border-left-color:${style.color}" onclick="toggleEquipTypeGroup('${safeType}')">
@@ -2425,6 +2463,8 @@ function renderEquipment(filteredData) {
         `;
     }).join('');
     document.getElementById('equipmentTotalCount').textContent = equipmentData.length;
+    _equipViewData = data;
+    updateEquipmentTypeIndex();
     updateEquipmentTypeFilter();
 }
 
@@ -2540,6 +2580,8 @@ function toggleNormalEquipGroup(headerEl) {
 function filterEquipments() {
     const keywords = parseKeywords(document.getElementById('equipmentSearchInput').value);
     const typeFilter = document.getElementById('equipmentTypeFilter') ? document.getElementById('equipmentTypeFilter').value : '';
+    // 类型下拉筛选与类型索引高亮保持一致
+    _activeEquipType = typeFilter;
     const filtered = equipmentData.filter(eq => {
         if (typeFilter && (eq.type || '未分类') !== typeFilter) return false;
         // 统一搜索: 名称 / ID / 类型 / 所属 / 关联效果 (ID + 效果名称 + 效果描述)
@@ -2553,9 +2595,134 @@ function updateEquipmentTypeFilter() {
     const select = document.getElementById('equipmentTypeFilter');
     if (!select) return;
     const currentVal = select.value;
-    const types = [...new Set(equipmentData.map(eq => eq.type || '未分类'))].sort();
+    const types = sortEquipTypes([...new Set(equipmentData.map(eq => eq.type || '未分类'))]);
     select.innerHTML = '<option value="">全部类型</option>' + types.map(t => `<option value="${t}">${t}</option>`).join('');
     if (types.includes(currentVal)) select.value = currentVal;
+}
+
+// ---- 装备类型索引 ----
+// 列出装备表全部类型(不随筛选消失)与各自数量, 点击跳转到下方对应类型分组
+function updateEquipmentTypeIndex() {
+    const box = document.getElementById('equipmentTypeIndex');
+    if (!box) return;
+
+    if (!equipmentData.length) {
+        box.innerHTML = '';
+        box.style.display = 'none';
+        return;
+    }
+    box.style.display = '';
+
+    // 全部类型(来自完整装备数据) + 当前视图下各类型数量
+    const allTypes = sortEquipTypes([...new Set(equipmentData.map(eq => eq.type || '未分类'))]);
+    const totals = {};
+    equipmentData.forEach(eq => {
+        const t = eq.type || '未分类';
+        totals[t] = (totals[t] || 0) + 1;
+    });
+    const visible = {};
+    (_equipViewData || equipmentData).forEach(eq => {
+        const t = eq.type || '未分类';
+        visible[t] = (visible[t] || 0) + 1;
+    });
+
+    // 高亮: 类型下拉筛选优先(在 filterEquipments 中同步), 其次是最近点击的索引项
+    if (_activeEquipType && !allTypes.includes(_activeEquipType)) _activeEquipType = '';
+
+    const chips = allTypes.map(t => {
+        const style = getEquipTypeStyle(t);
+        const shown = visible[t] || 0;
+        const total = totals[t] || 0;
+        const cls = ['equip-index-chip'];
+        if (shown === 0) cls.push('is-empty');
+        if (t === _activeEquipType) cls.push('active');
+        const tip = shown === total
+            ? `跳转到「${t}」类装备（共 ${total} 件）`
+            : `跳转到「${t}」类装备（共 ${total} 件，当前筛选命中 ${shown} 件）`;
+        return `
+            <button type="button" class="${cls.join(' ')}" style="--type-color:${style.color}"
+                    onclick="jumpToEquipType('${jsArg(t)}')" title="${esc(tip)}">
+                <span class="equip-index-chip-icon">${style.icon}</span>
+                <span class="equip-index-chip-name">${esc(t)}</span>
+                <span class="equip-index-chip-count">${shown}</span>
+            </button>
+        `;
+    }).join('');
+
+    box.innerHTML = `
+        <div class="equip-index-head">
+            <span class="equip-index-title">类型索引</span>
+            <span class="equip-index-total">${allTypes.length} 类 · ${equipmentData.length} 件</span>
+        </div>
+        <div class="equip-index-chips">${chips}</div>
+    `;
+}
+
+// 点击类型索引: 展开并滚动到对应类型分组 (被搜索/筛选隐藏时先回到全部)
+function jumpToEquipType(type) {
+    if (!equipmentData.length) return;
+    const safeType = equipTypeSafeName(type);
+    const input = document.getElementById('equipmentSearchInput');
+    const sel = document.getElementById('equipmentTypeFilter');
+    let group = document.getElementById('equip-type-group-' + safeType);
+
+    if (!group) {
+        let relaxed = false;
+        if (sel && sel.value) {
+            sel.value = '';
+            relaxed = true;
+        }
+        if (input && input.value) {
+            input.value = '';
+            relaxed = true;
+        }
+        if (relaxed) {
+            filterEquipments();
+            group = document.getElementById('equip-type-group-' + safeType);
+        }
+    }
+    if (!group) return;
+
+    _activeEquipType = type;
+
+    // 折叠状态下先展开
+    if (!group.classList.contains('expanded')) {
+        group.classList.remove('collapsed');
+        group.classList.add('expanded');
+        const toggleIcon = group.querySelector('.equipment-type-toggle-icon');
+        if (toggleIcon) toggleIcon.textContent = '▼';
+    }
+
+    const header = group.querySelector('.equipment-type-header');
+    scrollIntoMainContent(group, 16);
+    if (header) {
+        header.classList.remove('equip-type-flash');
+        void header.offsetWidth;   // 重排以重启动画
+        header.classList.add('equip-type-flash');
+        setTimeout(() => header.classList.remove('equip-type-flash'), 1600);
+    }
+
+    updateEquipmentTypeIndex();
+}
+
+// 将元素滚动到主滚动区(.main-content)可视顶部下方 offset 像素处
+// 近距离(一屏半内)平滑滚动; 跨越多屏时直接定位, 避免长时间"飞行"
+function scrollIntoMainContent(el, offset) {
+    if (!el) return;
+    const container = document.querySelector('.main-content');
+    if (!container) {
+        el.scrollIntoView({ block: 'start' });
+        return;
+    }
+    const box = container.getBoundingClientRect();
+    const rect = el.getBoundingClientRect();
+    const top = Math.max(0, container.scrollTop + (rect.top - box.top) - (offset || 0));
+    if (typeof container.scrollTo === 'function') {
+        const smooth = Math.abs(top - container.scrollTop) <= container.clientHeight * 1.5;
+        container.scrollTo({ top, behavior: smooth ? 'smooth' : 'auto' });
+    } else {
+        container.scrollTop = top;
+    }
 }
 
 // ---- 切换装备类型分组折叠/展开 ----
@@ -3316,6 +3483,11 @@ function esc(v) {
         .replace(/>/g, '&gt;')
         .replace(/"/g, '&quot;')
         .replace(/'/g, '&#39;');
+}
+
+// ---- JS 字符串字面量转义 (拼进 inline onclick 的字符串参数) ----
+function jsArg(v) {
+    return String(v).replace(/\\/g, '\\\\').replace(/'/g, "\\'");
 }
 
 // ============================================================

@@ -8,7 +8,7 @@
     <meta http-equiv="Expires" content="0">
     <title>古荒大陆编年史</title>
     <link rel="icon" type="image/webp" href="assets/logo.webp">
-    <link rel="stylesheet" href="css/style.css?v=110">
+    <link rel="stylesheet" href="css/style.css?v=111">
 </head>
 <body>
     <div class="background-image"></div>
@@ -648,6 +648,8 @@
                         </select>
                     </div>
                 </div>
+                <!-- 类型索引: 列出装备表全部类型与数量, 点击跳转到对应类型分组 -->
+                <div class="equip-type-index" id="equipmentTypeIndex"></div>
                 <div class="equipment-grid" id="equipmentGrid"></div>
             </div>
 
@@ -801,6 +803,6 @@
     <!-- 注: xlsx.min.js 仅 tools/import.js (Node 端) 需要, 浏览器端不再加载 (约 880KB) -->
     <script src="js/auto-import-data.js?v=45" onerror="console.error('⚠️ auto-import-data.js 加载失败！请先运行一键导入生成数据文件。')"></script>
     <script src="js/data.js?v=20"></script>
-    <script src="js/app.js?v=99"></script>
+    <script src="js/app.js?v=100"></script>
 </body>
 </html>

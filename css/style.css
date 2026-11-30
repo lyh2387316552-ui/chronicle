@@ -2156,6 +2156,153 @@ body[data-page="home"] .home-modules {
     border-radius: 10px;
 }
 
+/* ---- 装备类型索引 (全部类型 + 数量, 点击跳转到对应分组) ---- */
+.equip-type-index {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: start;
+    gap: 10px 14px;
+    margin: -8px 0 24px;
+    padding: 12px 20px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    backdrop-filter: blur(8px);
+}
+
+.equip-index-head {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    padding-top: 6px;
+}
+
+.equip-index-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+.equip-index-total {
+    font-size: 12px;
+    color: var(--text-muted);
+    white-space: nowrap;
+}
+
+.equip-index-chips {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+}
+
+/* 窄屏: 标题独占一行, 索引项铺满整行换行 */
+@media (max-width: 1100px) {
+    .equip-type-index {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 8px 0;
+    }
+
+    .equip-index-head {
+        padding-top: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .equip-type-index {
+        padding: 10px 14px;
+    }
+
+    .equip-index-chip {
+        gap: 5px;
+        padding: 3px 8px 3px 7px;
+        font-size: 12px;
+    }
+
+    .equip-index-chip-icon {
+        font-size: 13px;
+    }
+}
+
+.equip-index-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px 4px 9px;
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--type-color, var(--accent));
+    border-radius: 0px 12px;
+    background: rgba(255, 255, 255, 0.03);
+    color: var(--text-primary);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.6;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+}
+
+.equip-index-chip:hover {
+    background: rgba(255, 255, 255, 0.09);
+    border-color: var(--type-color, var(--accent));
+    transform: translateY(-1px);
+}
+
+.equip-index-chip.active {
+    background: rgba(212, 160, 86, 0.14);
+    border-color: var(--type-color, var(--accent));
+    box-shadow: 0 0 0 1px var(--type-color, var(--accent)) inset;
+}
+
+.equip-index-chip.is-empty {
+    opacity: 0.36;
+}
+
+.equip-index-chip.is-empty:hover {
+    opacity: 0.75;
+}
+
+.equip-index-chip-icon {
+    font-size: 15px;
+    line-height: 1;
+}
+
+.equip-index-chip-count {
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.5;
+    min-width: 20px;
+    padding: 0 6px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--type-color, var(--accent));
+    text-align: center;
+}
+
+/* 点击索引后, 目标分组标题闪烁提示 */
+.equipment-type-header.equip-type-flash {
+    animation: equipTypeFlash 1.5s ease;
+}
+
+@keyframes equipTypeFlash {
+    0% {
+        background: rgba(212, 160, 86, 0.38);
+        box-shadow: 0 0 0 2px rgba(212, 160, 86, 0.7);
+    }
+    65% {
+        background: rgba(212, 160, 86, 0.10);
+        box-shadow: 0 0 0 2px rgba(212, 160, 86, 0.15);
+    }
+    100% {
+        background: transparent;
+        box-shadow: none;
+    }
+}
+
 /* ---- Equipment Empty State ---- */
 .equipment-empty {
     grid-column: 1 / -1;
