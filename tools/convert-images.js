@@ -18,11 +18,13 @@ const KEEP_SOURCE = process.argv.includes('--keep-source');
 const ROOTS = process.argv.slice(2).filter(arg => !arg.startsWith('--'));
 
 function loadSharp() {
+    // 查找顺序: 项目自带运行时(E:\古荒编年史\工具\node) > 网站目录 node_modules > 便携 node 同级 > 裸模块名
     const candidates = [
-        'sharp',
+        path.resolve(__dirname, '..', '..', '工具', 'node', 'node_modules', 'sharp'),
         path.resolve(__dirname, '..', 'node_modules', 'sharp'),
+        path.resolve(path.dirname(process.execPath), 'node_modules', 'sharp'),
         path.resolve(path.dirname(process.execPath), '..', 'node_modules', 'sharp'),
-        path.resolve(process.env.USERPROFILE || '', '.cache', 'codex-runtimes', 'codex-primary-runtime', 'dependencies', 'node', 'node_modules', 'sharp')
+        'sharp'
     ];
     for (const candidate of candidates) {
         try {
@@ -31,7 +33,7 @@ function loadSharp() {
             // Try the next known runtime location.
         }
     }
-    throw new Error('找不到 sharp 图片转换库。请使用项目配置的 Node.js 运行时，或先安装 sharp。');
+    throw new Error('找不到 sharp 图片转换库。请确认 E:\\古荒编年史\\工具\\node 目录完整，或在网站目录执行 npm i sharp。');
 }
 
 function collectFiles(root, result = []) {

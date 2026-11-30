@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * 数据源复制脚本 (增量同步版)
- * 将本地绝对路径下的数据源文件/文件夹增量复制到数据仓库 chronicle-data 的 data-sources 中
+ * 将本地绝对路径下的数据源文件/文件夹增量复制到数据仓库的 data-sources 中
  * 已存在且未变化的文件自动跳过，仅复制新增/变更的文件
  *
  * 运行: node copy-data.js
@@ -20,8 +20,8 @@ try {
     try { XLSX = require('xlsx'); } catch (e2) { XLSX = null; }
 }
 
-// 数据仓库位于项目同级目录 ../chronicle-data
-const DATA_REPO_DIR = path.join(__dirname, '..', '..', 'chronicle-data');
+// 数据仓库位于项目同级目录 ../数据 (远程仓库名 chronicle-data)
+const DATA_REPO_DIR = path.join(__dirname, '..', '..', '数据');
 const DATA_SOURCES_DIR = path.join(DATA_REPO_DIR, 'data-sources');
 const ICON_DIR = path.join(DATA_REPO_DIR, 'icon');
 const VIDEO_DIR = path.join(DATA_REPO_DIR, 'videos');
@@ -45,8 +45,8 @@ const GEM_ITEM_TYPE = '7';
 
 // 数据源映射: 本地绝对路径(游戏引擎/策划导出) → 数据仓库 data-sources
 // 文件夹(target 为目录名)同步到 data-sources/xxx/; 表格文件(target 为文件名)直接平铺到 data-sources/
-// type === 'icon'  时, target 相对 chronicle-data/icon/  目录 (图片同步后由 convert-images 转为 webp)
-// type === 'video' 时, target 相对 chronicle-data/videos/ 目录 (target 留空表示直接放 videos/ 根目录)
+// type === 'icon'  时, target 相对数据仓库 icon/  目录 (图片同步后由 convert-images 转为 webp)
+// type === 'video' 时, target 相对数据仓库 videos/ 目录 (target 留空表示直接放 videos/ 根目录)
 const MAPPINGS = [
     { source: 'D:\\NewProject\\battleEdit\\Skill',         target: 'Skill' },
     { source: 'D:\\NewProject\\battleEdit\\SkillModule',   target: 'SkillModule' },
@@ -365,7 +365,7 @@ function syncItemIconDir(srcDir, destDir, baseSet, stats) {
     return { copied, skipped, removed };
 }
 
-// 增量同步技能视频目录: 目标为 chronicle-data/videos
+// 增量同步技能视频目录: 目标为数据仓库 videos
 // 录屏导出偶尔会缺失扩展名, 这里统一按 .mp4 落盘, 保证 import.js 扫描清单时能收录
 function syncVideoDir(srcDir, destDir, stats) {
     const VIDEO_EXT_RE = /\.(mp4|webm|ogg|mov|m4v)$/i;
@@ -422,7 +422,7 @@ function main() {
     // 检查数据仓库是否存在
     if (!fs.existsSync(DATA_REPO_DIR)) {
         console.error('❌ 数据仓库目录不存在: ' + DATA_REPO_DIR);
-        console.error('   请先克隆: git clone https://github.com/lyh2387316552-ui/chronicle-data.git');
+        console.error('   请先克隆到该位置: git clone https://github.com/lyh2387316552-ui/chronicle-data.git "' + DATA_REPO_DIR + '"');
         process.exit(1);
     }
 
@@ -468,7 +468,7 @@ function main() {
         }
 
         const stat = fs.statSync(src);
-        // type === 'icon' 时目标为 chronicle-data/icon/, type === 'video' 时为 chronicle-data/videos/, 其余为 data-sources/
+        // type === 'icon' 时目标为数据仓库 icon/, type === 'video' 时为 videos/, 其余为 data-sources/
         const isIcon = m.type === 'icon';
         const isVideo = m.type === 'video';
         const baseDir = isIcon ? ICON_DIR : (isVideo ? VIDEO_DIR : DATA_SOURCES_DIR);

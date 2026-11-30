@@ -1,15 +1,17 @@
 // 本地开发静态服务器 (零依赖, 用于浏览器预览/测试)
 // 用法: node tools/dev-server.js [端口]   默认 8080
 // 同时托管两个根目录:
-//   /                 -> 项目根 chronicle (前端页面)
-//   /chronicle-data/  -> 同级数据仓库 chronicle-data (图标/视频等资源)
+//   /                 -> 项目根 (前端页面)
+//   /chronicle-data/  -> 同级数据仓库「数据」(图标/视频等资源)
+//   注: URL 前缀保持 /chronicle-data/ 不变, 网页端 data.js 依赖该前缀,
+//       只是物理目录指向本地的「数据」文件夹。
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
 
 const PORT = parseInt(process.argv[2], 10) || 8080;
 const ROOT = path.resolve(__dirname, '..');
-const DATA_ROOT = path.resolve(__dirname, '..', '..', 'chronicle-data');
+const DATA_ROOT = path.resolve(__dirname, '..', '..', '数据');
 
 const MIME = {
     '.html': 'text/html; charset=utf-8',

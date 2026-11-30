@@ -680,9 +680,10 @@ function findRefData(refId) {
 })();
 
 // ============================================================
-// 数据与资源仓库 (chronicle-data) - 网页的图标/视频统一从这里拉取
+// 数据与资源仓库 (远程仓库名 chronicle-data, 本地目录「数据」)
+// 网页的图标/视频统一从这里拉取
 // 线上:  https://lyh2387316552-ui.github.io/chronicle-data/
-// 本地预览: tools/dev-server.js 会同时托管 chronicle-data,
+// 本地预览: tools/dev-server.js 把 /chronicle-data/ 映射到本地的「数据」目录,
 //          在 localhost / 127.0.0.1 下自动切到本地地址 (支持任意端口)
 // file:// 协议下仍从数据仓库公网拉取
 // ============================================================

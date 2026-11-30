@@ -15,8 +15,13 @@ echo ==================================================
 echo.
 
 rem === Find Node.js ===
+rem 优先使用项目自带运行时 (..\..\工具\node, 内含 sharp, 不依赖 C 盘)
+set "LOCAL_NODE=%~dp0..\..\工具\node\node.exe"
 set "NODE_EXE="
-where node >nul 2>&1 && set "NODE_EXE=node"
+if exist "%LOCAL_NODE%" set "NODE_EXE=%LOCAL_NODE%"
+if not defined NODE_EXE (
+    where node >nul 2>&1 && set "NODE_EXE=node"
+)
 
 if not defined NODE_EXE (
     if exist "C:\Program Files\nodejs\node.exe" set "NODE_EXE=C:\Program Files\nodejs\node.exe"
@@ -30,13 +35,10 @@ if not defined NODE_EXE (
 if not defined NODE_EXE (
     if exist "%ProgramFiles%\nodejs\node.exe" set "NODE_EXE=%ProgramFiles%\nodejs\node.exe"
 )
-if not defined NODE_EXE (
-    if exist "%USERPROFILE%\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin\node.exe" set "NODE_EXE=%USERPROFILE%\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin\node.exe"
-)
 
-rem 图片转换优先使用带 sharp 的工作区运行时
+rem 图片转换同样使用项目自带运行时 (convert-images.js 从其 node_modules\sharp 加载)
 set "IMAGE_NODE_EXE=%NODE_EXE%"
-if exist "%USERPROFILE%\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin\node.exe" set "IMAGE_NODE_EXE=%USERPROFILE%\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin\node.exe"
+if exist "%LOCAL_NODE%" set "IMAGE_NODE_EXE=%LOCAL_NODE%"
 
 if not defined NODE_EXE (
     echo [ERROR] Node.js not found!
@@ -49,8 +51,8 @@ if not defined NODE_EXE (
 echo Using Node: %NODE_EXE%
 echo.
 
-rem === 数据仓库位置 (项目同级目录) ===
-set "DATA_REPO=%~dp0..\..\chronicle-data"
+rem === 数据仓库位置 (项目同级目录, 本地文件夹名为「数据」) ===
+set "DATA_REPO=%~dp0..\..\数据"
 
 rem === Git 网络参数 ===
 rem 固定 OpenSSL + HTTP/1.1，避免 Schannel/HTTP2 长连接被代理或线路重置

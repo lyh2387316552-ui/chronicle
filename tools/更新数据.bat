@@ -12,8 +12,13 @@ echo ==================================================
 echo.
 
 rem === Find Node.js ===
+rem 优先使用项目自带运行时 (..\..\工具\node, 内含 sharp, 不依赖 C 盘)
+set "LOCAL_NODE=%~dp0..\..\工具\node\node.exe"
 set "NODE_EXE="
-where node >nul 2>&1 && set "NODE_EXE=node"
+if exist "%LOCAL_NODE%" set "NODE_EXE=%LOCAL_NODE%"
+if not defined NODE_EXE (
+    where node >nul 2>&1 && set "NODE_EXE=node"
+)
 
 if not defined NODE_EXE (
     if exist "C:\Program Files\nodejs\node.exe" set "NODE_EXE=C:\Program Files\nodejs\node.exe"
@@ -39,8 +44,8 @@ if not defined NODE_EXE (
 echo Using Node: %NODE_EXE%
 echo.
 
-rem === 数据仓库位置 (项目同级目录) ===
-set "DATA_REPO=%~dp0..\..\chronicle-data"
+rem === 数据仓库位置 (项目同级目录, 本地文件夹名为「数据」) ===
+set "DATA_REPO=%~dp0..\..\数据"
 
 if not exist "%DATA_REPO%\.git" (
     echo [Step 0] 数据仓库不存在，正在克隆...
