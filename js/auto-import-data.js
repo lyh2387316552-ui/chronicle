@@ -1,10 +1,10 @@
 // 此文件由 import.js 自动生成，请勿手动编辑
-// 生成时间: 2026-11-30T01:52:31.704Z
+// 生成时间: 2026-12-10T12:19:38.105Z
 window.__AUTO_IMPORT_DATA__ = {
   "activeSkills": [
     {
       "id": "1110000010",
-      "name": "月光斩一段",
+      "name": "月光斩",
       "category": "战斗技能",
       "subCategory": "战斗攻击",
       "isNew": false,
@@ -32,7 +32,7 @@ window.__AUTO_IMPORT_DATA__ = {
         ]
       },
       "icon": "skill/jianke/2",
-      "skillCd": 600
+      "skillCd": 0
     },
     {
       "id": "1110000011",
@@ -58,7 +58,7 @@ window.__AUTO_IMPORT_DATA__ = {
         ]
       },
       "icon": "",
-      "skillCd": 500
+      "skillCd": 0
     },
     {
       "id": "1110000012",
@@ -543,7 +543,6 @@ window.__AUTO_IMPORT_DATA__ = {
           "0",
           "2",
           "7",
-          "8",
           "11",
           "15",
           "19"
@@ -555,7 +554,6 @@ window.__AUTO_IMPORT_DATA__ = {
           "投射物",
           "物理",
           "范围",
-          "持续",
           "可重复",
           "15",
           "旋风"
@@ -666,7 +664,7 @@ window.__AUTO_IMPORT_DATA__ = {
         ]
       },
       "icon": "skill/linshi/14",
-      "skillCd": 12000
+      "skillCd": 16000
     },
     {
       "id": "1120000080",
@@ -1339,11 +1337,11 @@ window.__AUTO_IMPORT_DATA__ = {
         ]
       },
       "icon": "skill/jianke/5",
-      "skillCd": 20000
+      "skillCd": 15000
     },
     {
       "id": "1140000011",
-      "name": "月神赐福剑影",
+      "name": "冰寒落刃",
       "category": "增益技能",
       "subCategory": "增益辅助",
       "isNew": false,
@@ -3745,7 +3743,7 @@ window.__AUTO_IMPORT_DATA__ = {
     },
     {
       "id": "2340000140",
-      "name": "装备-透支与偿还",
+      "name": "装备-星界投影",
       "category": "传奇特技",
       "subCategory": "增益",
       "isNew": false,
@@ -4482,7 +4480,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10089",
       "name": "天赋-太刀-移动速度转攻击伤害",
-      "description": "对于移动速度的增加或减少的20% 同时作用于额外攻击伤害，最多额外+30% 攻击伤害",
+      "description": "对于移动速度的增加或减少的50% 同时作用于额外攻击伤害，最多额外+50% 攻击伤害",
       "category": "天赋",
       "subCategory": "通用",
       "isNew": false
@@ -4825,8 +4823,8 @@ window.__AUTO_IMPORT_DATA__ = {
     },
     {
       "id": "10134",
-      "name": "幻影天赋-天生幻影",
-      "description": "幻影残响的幻影上限+1",
+      "name": "幻影天赋-ban技能1",
+      "description": "",
       "category": "天赋",
       "subCategory": "通用",
       "isNew": false
@@ -4946,7 +4944,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10149",
       "name": "毁灭注能层数增加",
-      "description": "毁灭注能层数上限+{0}\\n\\n每层毁灭注能提供额外5%的技能倍率",
+      "description": "毁灭注能层数上限+{0}",
       "category": "通用",
       "subCategory": "通用",
       "isNew": false
@@ -4954,7 +4952,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10150",
       "name": "洞察注能层数增加",
-      "description": "洞察注能层数上限+{0}\\n\\n每层洞察注能提供额外3.5%的暴击率和额外2.5%的暴击伤害",
+      "description": "洞察注能层数上限+{0}",
       "category": "通用",
       "subCategory": "通用",
       "isNew": false
@@ -4962,7 +4960,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10151",
       "name": "穿透注能层数增加",
-      "description": "穿透注能层数上限+{0}\\n\\n每层穿透注能提供额外5%的抗性穿透",
+      "description": "穿透注能层数上限+{0}",
       "category": "通用",
       "subCategory": "通用",
       "isNew": false
@@ -4970,7 +4968,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10152",
       "name": "混乱注能层数增加",
-      "description": "混乱注能层数上限+{0}\\n\\n每层混乱注能提供额外7.5%的异常状态效果",
+      "description": "混乱注能层数上限+{0}",
       "category": "通用",
       "subCategory": "通用",
       "isNew": false
@@ -4978,7 +4976,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10153",
       "name": "迅捷注能层数增加",
-      "description": "迅捷注能层数上限+{0}\\n\\n每层迅捷注能提供额外4%的攻/施法速度和额外1%的移动速度",
+      "description": "迅捷注能层数上限+{0}",
       "category": "通用",
       "subCategory": "通用",
       "isNew": false
@@ -5058,7 +5056,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10167",
       "name": "每3%投射物速度提供的1%投射物额外伤害，最多提供15%投射物额外伤害",
-      "description": "每{0}投射物速度提供的1%投射物额外伤害，最多提供{1}投射物额外伤害",
+      "description": "每1%投射物速度提供的1%投射物额外伤害，最多提供{0}投射物额外伤害",
       "category": "通用",
       "subCategory": "通用",
       "isNew": false
@@ -5226,7 +5224,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10188",
       "name": "毁灭注能持续时间提高",
-      "description": "每层毁灭注能还会提高{0}伤害\\n\\n每层毁灭注能提供额外5%的技能倍率",
+      "description": "每层毁灭注能还会提高{0}伤害",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -5234,7 +5232,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10189",
       "name": "洞察注能持续时间提高",
-      "description": "每层洞察注能还会提高{0}伤害\\n\\n每层洞察注能提供额外3.5%的暴击率和额外2.5%的暴击伤害",
+      "description": "每层洞察注能还会提高{0}伤害",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -5242,7 +5240,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10190",
       "name": "穿透注能持续时间提高",
-      "description": "每层穿透注能还会提高{0}伤害\\n\\n每层穿透注能提供额外5%的抗性穿透",
+      "description": "每层穿透注能还会提高{0}伤害",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -5250,7 +5248,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10191",
       "name": "混乱注能持续时间提高",
-      "description": "每层混乱注能还会提高{0}伤害\\n\\n每层混乱注能提供额外7.5%的异常状态效果",
+      "description": "每层混乱注能还会提高{0}伤害",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -5258,7 +5256,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10192",
       "name": "迅捷注能持续时间提高",
-      "description": "每层迅捷注能还会提高{0}伤害\\n\\n每层迅捷注能提供额外4%的攻/施法速度和额外1%的移动速度",
+      "description": "每层迅捷注能还会提高{0}伤害",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -5402,7 +5400,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10210",
       "name": "混乱注能-异常效果提高",
-      "description": "混乱注能-异常效果提高\\n\\n每层混乱注能提供额外7.5%的异常状态效果",
+      "description": "混乱注能-异常效果提高",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -5762,7 +5760,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10255",
       "name": "毁灭注能-物理额外伤害提高",
-      "description": "每层毁灭注能，物理额外伤害提高{0}（乘算）\\n\\n每层毁灭注能提供额外5%的技能倍率",
+      "description": "每层毁灭注能，物理额外伤害提高{0}（乘算）",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -5770,7 +5768,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10256",
       "name": "洞察注能-冰冷额外伤害提高",
-      "description": "每层洞察注能，冰冷额外伤害提高{0}（乘算）\\n\\n每层洞察注能提供额外3.5%的暴击率和额外2.5%的暴击伤害",
+      "description": "每层洞察注能，冰冷额外伤害提高{0}（乘算）",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -5778,7 +5776,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10257",
       "name": "穿透注能-火焰额外伤害提高",
-      "description": "每层穿透注能，火焰额外伤害提高{0}（乘算）\\n\\n每层穿透注能提供额外5%的抗性穿透",
+      "description": "每层穿透注能，火焰额外伤害提高{0}（乘算）",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -5786,7 +5784,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10258",
       "name": "混乱注能-混沌额外伤害提高",
-      "description": "每层穿透注能，混沌额外伤害提高{0}（乘算）\\n\\n每层穿透注能提供额外5%的抗性穿透",
+      "description": "每层穿透注能，混沌额外伤害提高{0}（乘算）",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -5794,7 +5792,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10259",
       "name": "迅捷注能-闪电额外伤害提高",
-      "description": "每层穿透注能，闪电额外伤害提高{0}（乘算）\\n\\n每层穿透注能提供额外5%的抗性穿透",
+      "description": "每层穿透注能，闪电额外伤害提高{0}（乘算）",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -5826,7 +5824,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10263",
       "name": "穿透注能-所有抗性穿透提高",
-      "description": "穿透注能-所有抗性穿透提高{0}\\n\\n每层穿透注能提供额外5%的抗性穿透",
+      "description": "穿透注能-所有抗性穿透提高{0}",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -5834,7 +5832,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10264",
       "name": "混乱注能-所有异常状态效果提高",
-      "description": "混乱注能-所有异常状态效果提高{0}\\n\\n每层混乱注能提供额外7.5%的异常状态效果",
+      "description": "混乱注能-所有异常状态效果提高{0}",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -5898,7 +5896,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10272",
       "name": "天赋-明目",
-      "description": "每层洞察注能可以使效果范围提高8%，攻击伤害额外提高6%\\n\\n每层洞察注能提供额外3.5%的暴击率和额外2.5%的暴击伤害",
+      "description": "每层洞察注能可以使效果范围提高8%，攻击伤害额外提高6%",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -5985,7 +5983,7 @@ window.__AUTO_IMPORT_DATA__ = {
     },
     {
       "id": "10283",
-      "name": "装备-战栗低语",
+      "name": "装备-战栗低语(不用)",
       "description": "使用近战攻击技能时有10%的概率直接冻结敌人，冷却10秒",
       "category": "",
       "subCategory": "通用",
@@ -6002,7 +6000,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10285",
       "name": "装备-护命匣",
-      "description": "装备-护命匣",
+      "description": "你造成的诅咒拥有无限的持续时间",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -6042,7 +6040,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10290",
       "name": "装备-狩猎礼节",
-      "description": "每层洞察注能使得暴击伤害提高{0}\\n\\n每层洞察注能提供额外3.5%的暴击率和额外2.5%的暴击伤害",
+      "description": "每层洞察注能使得暴击伤害提高{0}",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -6290,7 +6288,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10321",
       "name": "迅捷注能提高投射物速度",
-      "description": "每层迅捷注能可以使投射物速度提高{0}\\n\\n每层迅捷注能提供额外4%的攻/施法速度和额外1%的移动速度",
+      "description": "每层迅捷注能可以使投射物速度提高{0}",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -6298,7 +6296,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10322",
       "name": "迅捷注能会扣血",
-      "description": "每层[迅捷注能]会每秒扣除100点生命\\n\\n每层迅捷注能提供额外4%的攻/施法速度和额外1%的移动速度",
+      "description": "每层[迅捷注能]会每秒扣除100点生命",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -6338,7 +6336,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10327",
       "name": "天赋-内在潜力",
-      "description": "增加当前注能上限总层数150%的抗性穿透效果",
+      "description": "增加当前注能上限总层数300%的抗性穿透效果",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -6346,7 +6344,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10328",
       "name": "魔典天赋-归一",
-      "description": "你的分身技能仅能产生一个幻影，每个幻影数量会增加该幻影的25%的体型；技能范围+20%效果；幻影额外造成20%伤害",
+      "description": "你的分身技能仅能产生一个幻影，每个幻影数量会增加该幻影的25%的体型；技能范围+20%效果\\n幻影额外造成{0}伤害",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -6354,7 +6352,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10329",
       "name": "装备-连携点额外效果范围",
-      "description": "",
+      "description": "每点连击点获得额外效果",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -6362,7 +6360,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "103291",
       "name": "装备-连携点额外效果-范围数值",
-      "description": "每点连击点获得额外{0}的技能范围提高",
+      "description": "技能范围额外提高{0}",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -6402,7 +6400,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10334",
       "name": "传奇装备-自然之心1",
-      "description": "敌人每受到一种元素异常状态影响，攻击提高{0}",
+      "description": "敌人每受到一种元素异常状态影响，伤害提高{0}",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -6442,7 +6440,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10339",
       "name": "装备-抗性三三相等减伤",
-      "description": "当有抗性三三相等时，有额外的受到伤害减少{0}",
+      "description": "每有3个抗性相等时，有额外的受到伤害减少{0}，累乘计算上限为10",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -6450,7 +6448,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10340",
       "name": "装备-抗性三三相等增伤辅助",
-      "description": "当有抗性三三相等时，有额外的伤害提高{0}",
+      "description": "每有3个抗性相等时，有额外的伤害提高{0}，累乘计算上限为10",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -6458,23 +6456,23 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10341",
       "name": "天赋-流血获取毁灭注能几率",
-      "description": "造成流血时，有{0}概率获得毁灭注能\\n\\n每层毁灭注能提供额外5%的技能倍率",
+      "description": "造成流血时，有{0}概率获得毁灭注能",
       "category": "",
       "subCategory": "通用",
       "isNew": false
     },
     {
       "id": "10342",
-      "name": "天赋-点燃获取穿透注能几率",
-      "description": "造成点燃时，有{0}概率获得穿透注能\\n\\n每层穿透注能提供额外5%的抗性穿透",
+      "name": "天赋-冰冻获取洞察注能几率",
+      "description": "造成冰冻时，有{0}概率获得洞察注能",
       "category": "",
       "subCategory": "通用",
       "isNew": false
     },
     {
       "id": "10343",
-      "name": "天赋-冰冻获取洞察注能几率",
-      "description": "造成冰冻时，有{0}概率获得洞察注能\\n\\n每层洞察注能提供额外3.5%的暴击率和额外2.5%的暴击伤害",
+      "name": "天赋-点燃获取穿透注能几率",
+      "description": "造成点燃时，有{0}概率获得穿透注能",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -6482,7 +6480,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10344",
       "name": "天赋-感电获取速度注能几率",
-      "description": "造成感电时，有{0}概率获得迅捷注能\\n\\n每层迅捷注能提供额外4%的攻/施法速度和额外1%的移动速度",
+      "description": "造成感电时，有{0}概率获得迅捷注能",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -6490,7 +6488,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10345",
       "name": "天赋-中毒获取混乱注能几率",
-      "description": "造成中毒时，有{0}概率获得混乱注能\\n\\n每层混乱注能提供额外7.5%的异常状态效果",
+      "description": "造成中毒时，有{0}概率获得混乱注能",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -6498,7 +6496,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10346",
       "name": "装备-融入元素1",
-      "description": "当站在元素地面上时，移动速度提高{0}",
+      "description": "当站在元素地面上时，移动速度提高60%",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -6506,7 +6504,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10347",
       "name": "装备-融入元素2",
-      "description": "当站在元素地面上时，对应元素的伤害额外提高{0}",
+      "description": "当站在元素地面上时，对应元素的伤害额外提高40%",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -6530,7 +6528,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10350",
       "name": "装备-连击点额外效果-暴击伤害提高",
-      "description": "",
+      "description": "每点连击点获得额外效果",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -6538,7 +6536,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "103501",
       "name": "装备-连击点额外效果-暴击伤害提高-数值",
-      "description": "每点连击点获得{0}的额外攻击暴击伤害提高",
+      "description": "攻击暴击伤害额外提高{0}",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -6546,7 +6544,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "10351",
       "name": "装备-连击点额外效果-攻击伤害提高",
-      "description": "",
+      "description": "每点连击点获得额外效果",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -6554,7 +6552,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "103511",
       "name": "装备-连击点额外效果-攻击伤害提高-数值",
-      "description": "每点连击点获得{0}额外攻击伤害提高",
+      "description": "攻击伤害额外提高{0}",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -6571,6 +6569,62 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10353",
       "name": "所有注能层数增加",
       "description": "所有注能层数增加{0}",
+      "category": "",
+      "subCategory": "通用",
+      "isNew": false
+    },
+    {
+      "id": "10354",
+      "name": "幻影技能额外伤害",
+      "description": "幻影技能伤害额外提高{0}",
+      "category": "",
+      "subCategory": "通用",
+      "isNew": false
+    },
+    {
+      "id": "10355",
+      "name": "幻影残响的幻影上限+1",
+      "description": "幻影残响的幻影上限+1",
+      "category": "",
+      "subCategory": "通用",
+      "isNew": false
+    },
+    {
+      "id": "10356",
+      "name": "装备-非元素伤害转换为火焰伤害",
+      "description": "非元素伤害100%转换为火焰伤害",
+      "category": "",
+      "subCategory": "通用",
+      "isNew": false
+    },
+    {
+      "id": "10357",
+      "name": "剑刃几率增加",
+      "description": "剑刃几率增加{0}",
+      "category": "",
+      "subCategory": "通用",
+      "isNew": false
+    },
+    {
+      "id": "10358",
+      "name": "对血量低于50%的敌人伤害提高",
+      "description": "对血量低于50%的敌人伤害提高{0}",
+      "category": "",
+      "subCategory": "通用",
+      "isNew": false
+    },
+    {
+      "id": "10359",
+      "name": "装备-刺杀便裤",
+      "description": "每层洞察注能使得冷却回复速度加快{0}",
+      "category": "",
+      "subCategory": "通用",
+      "isNew": false
+    },
+    {
+      "id": "10360",
+      "name": "核心技能魔力消耗提高",
+      "description": "核心技能魔力消耗提高{0}",
       "category": "",
       "subCategory": "通用",
       "isNew": false
@@ -6768,7 +6822,7 @@ window.__AUTO_IMPORT_DATA__ = {
     },
     {
       "id": "10100",
-      "name": "基础暴击率",
+      "name": "暴击率",
       "description": "基础暴击率",
       "category": "2",
       "isNew": false
@@ -7238,7 +7292,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "11006",
       "name": "点燃概率",
-      "description": "点燃概率提高",
+      "description": "点燃概率",
       "category": "2",
       "isNew": false
     },
@@ -7314,8 +7368,8 @@ window.__AUTO_IMPORT_DATA__ = {
     },
     {
       "id": "11017",
-      "name": "元素异常抗性",
-      "description": "元素异常状态抵抗",
+      "name": "异常状态抵抗",
+      "description": "异常状态抵抗",
       "category": "2",
       "isNew": false
     },
@@ -7553,7 +7607,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "11054",
       "name": "流血概率",
-      "description": "流血几率",
+      "description": "流血概率",
       "category": "2",
       "isNew": false
     },
@@ -7857,6 +7911,20 @@ window.__AUTO_IMPORT_DATA__ = {
       "description": "抗性反转概率",
       "category": "2",
       "isNew": false
+    },
+    {
+      "id": "11098",
+      "name": "免疫中毒概率",
+      "description": "免疫中毒概率",
+      "category": "2",
+      "isNew": false
+    },
+    {
+      "id": "11099",
+      "name": "免疫流血概率",
+      "description": "免疫流血概率",
+      "category": "2",
+      "isNew": false
     }
   ],
   "equipment": [
@@ -8038,7 +8106,7 @@ window.__AUTO_IMPORT_DATA__ = {
         {
           "refId": "104801",
           "name": "装备-星界投影",
-          "desc": "每隔10秒消耗掉自身的全部注能，获得x的额外伤害，持续6秒",
+          "desc": "每隔10秒消耗掉自身的全部注能，获得20%的额外伤害，持续6秒",
           "random": false,
           "poolId": "104801"
         },
@@ -9098,7 +9166,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "1300103",
       "isNew": true,
       "source": "sync",
-      "quality": "7",
+      "quality": "6",
       "icon": "zhuangbei/129/304",
       "spIcon": ""
     },
@@ -9653,70 +9721,70 @@ window.__AUTO_IMPORT_DATA__ = {
         {
           "refId": "102701",
           "name": "获得满层毁灭注能",
-          "desc": "拥有满层毁灭注能\\n\\n每层毁灭注能提供额外5%的技能倍率 0",
+          "desc": "拥有满层毁灭注能 0",
           "random": false,
           "poolId": "102701"
         },
         {
           "refId": "102702",
           "name": "获得满层洞察注能",
-          "desc": "拥有满层洞察注能\\n\\n每层洞察注能提供额外3.5%的暴击率和额外2.5%的暴击伤害 0",
+          "desc": "拥有满层洞察注能 0",
           "random": false,
           "poolId": "102701"
         },
         {
           "refId": "102703",
           "name": "获得满层穿透注能",
-          "desc": "拥有满层穿透注能\\n\\n每层穿透注能提供额外5%的抗性穿透 0",
+          "desc": "拥有满层穿透注能 0",
           "random": false,
           "poolId": "102701"
         },
         {
           "refId": "102704",
           "name": "获得满层混乱注能",
-          "desc": "拥有满层混乱注能\\n\\n每层混乱注能提供额外7.5%的异常状态效果 0",
+          "desc": "拥有满层混乱注能 0",
           "random": false,
           "poolId": "102701"
         },
         {
           "refId": "102705",
           "name": "获得满层迅捷注能",
-          "desc": "拥有满层迅捷注能\\n\\n每层迅捷注能提供额外4%的攻/施法速度和额外1%的移动速度 0",
+          "desc": "拥有满层迅捷注能 0",
           "random": false,
           "poolId": "102701"
         },
         {
           "refId": "102706",
           "name": "毁灭注能层数增加",
-          "desc": "毁灭注能层数上限+1\\n\\n每层毁灭注能提供额外5%的技能倍率",
+          "desc": "毁灭注能层数上限+1",
           "random": false,
           "poolId": "102702"
         },
         {
           "refId": "102707",
           "name": "洞察注能层数增加",
-          "desc": "洞察注能层数上限+1\\n\\n每层洞察注能提供额外3.5%的暴击率和额外2.5%的暴击伤害",
+          "desc": "洞察注能层数上限+1",
           "random": false,
           "poolId": "102702"
         },
         {
           "refId": "102708",
           "name": "穿透注能层数增加",
-          "desc": "穿透注能层数上限+1\\n\\n每层穿透注能提供额外5%的抗性穿透",
+          "desc": "穿透注能层数上限+1",
           "random": false,
           "poolId": "102702"
         },
         {
           "refId": "102709",
           "name": "混乱注能层数增加",
-          "desc": "混乱注能层数上限+1\\n\\n每层混乱注能提供额外7.5%的异常状态效果",
+          "desc": "混乱注能层数上限+1",
           "random": false,
           "poolId": "102702"
         },
         {
           "refId": "102710",
           "name": "迅捷注能层数增加",
-          "desc": "迅捷注能层数上限+1\\n\\n每层迅捷注能提供额外4%的攻/施法速度和额外1%的移动速度",
+          "desc": "迅捷注能层数上限+1",
           "random": false,
           "poolId": "102702"
         },
@@ -9782,76 +9850,147 @@ window.__AUTO_IMPORT_DATA__ = {
     },
     {
       "id": "EQ0019",
+      "name": "刺杀便裤 - 铸铁腿甲",
+      "type": "裤子",
+      "effects": [
+        {
+          "refId": "105501",
+          "name": "防御力",
+          "desc": "防御力增加160~240",
+          "random": false,
+          "poolId": "105501"
+        },
+        {
+          "refId": "105502",
+          "name": "装备-刺杀便裤",
+          "desc": "每层洞察注能使得冷却回复速度加快3.00%~5.00%",
+          "random": false,
+          "poolId": "105502"
+        },
+        {
+          "refId": "105503",
+          "name": "元素伤害提高",
+          "desc": "元素伤害提高30.00%~70.00%",
+          "random": false,
+          "poolId": "105503"
+        },
+        {
+          "refId": "105504",
+          "name": "元素抗性",
+          "desc": "元素抗性增加5.00%~7.00%",
+          "random": false,
+          "poolId": "105504"
+        }
+      ],
+      "poolGroups": [
+        {
+          "poolId": "105501",
+          "ids": [
+            "105501"
+          ],
+          "total": 1
+        },
+        {
+          "poolId": "105502",
+          "ids": [
+            "105502"
+          ],
+          "total": 1
+        },
+        {
+          "poolId": "105503",
+          "ids": [
+            "105503"
+          ],
+          "total": 1
+        },
+        {
+          "poolId": "105504",
+          "ids": [
+            "105504"
+          ],
+          "total": 1
+        }
+      ],
+      "sourceId": "1400101",
+      "isNew": true,
+      "source": "sync",
+      "quality": "6",
+      "icon": "zhuangbei/103/1202",
+      "spIcon": ""
+    },
+    {
+      "id": "EQ0020",
       "name": "聚能爆发 - 钢制腿甲",
       "type": "裤子",
       "effects": [
         {
           "refId": "102601",
           "name": "毁灭注能-物理额外伤害提高",
-          "desc": "每层毁灭注能，物理额外伤害提高30.000%~60.000%（乘算）\\n\\n每层毁灭注能提供额外5%的技能倍率",
+          "desc": "每层毁灭注能，物理额外伤害提高8.000%~15.000%（乘算）",
           "random": false,
           "poolId": "102601"
         },
         {
           "refId": "102602",
           "name": "洞察注能-冰冷额外伤害提高",
-          "desc": "每层洞察注能，冰冷额外伤害提高30.000%~60.000%（乘算）\\n\\n每层洞察注能提供额外3.5%的暴击率和额外2.5%的暴击伤害",
+          "desc": "每层洞察注能，冰冷额外伤害提高8.000%~15.000%（乘算）",
           "random": false,
           "poolId": "102601"
         },
         {
           "refId": "102603",
           "name": "穿透注能-火焰额外伤害提高",
-          "desc": "每层穿透注能，火焰额外伤害提高30.000%~60.000%（乘算）\\n\\n每层穿透注能提供额外5%的抗性穿透",
+          "desc": "每层穿透注能，火焰额外伤害提高8.000%~15.000%（乘算）",
           "random": false,
           "poolId": "102601"
         },
         {
           "refId": "102604",
           "name": "混乱注能-混沌额外伤害提高",
-          "desc": "每层穿透注能，混沌额外伤害提高30.000%~60.000%（乘算）\\n\\n每层穿透注能提供额外5%的抗性穿透",
+          "desc": "每层穿透注能，混沌额外伤害提高8.000%~15.000%（乘算）",
           "random": false,
           "poolId": "102601"
         },
         {
           "refId": "102605",
           "name": "迅捷注能-闪电额外伤害提高",
-          "desc": "每层穿透注能，闪电额外伤害提高30.000%~60.000%（乘算）\\n\\n每层穿透注能提供额外5%的抗性穿透",
+          "desc": "每层穿透注能，闪电额外伤害提高8.000%~15.000%（乘算）",
           "random": false,
           "poolId": "102601"
         },
         {
           "refId": "102606",
           "name": "毁灭注能层数增加",
-          "desc": "毁灭注能层数上限+1\\n\\n每层毁灭注能提供额外5%的技能倍率",
+          "desc": "毁灭注能层数上限+1",
           "random": false,
           "poolId": "102602"
         },
         {
           "refId": "102607",
           "name": "洞察注能层数增加",
-          "desc": "洞察注能层数上限+1\\n\\n每层洞察注能提供额外3.5%的暴击率和额外2.5%的暴击伤害",
+          "desc": "洞察注能层数上限+1",
           "random": false,
           "poolId": "102602"
         },
         {
           "refId": "102608",
           "name": "穿透注能层数增加",
-          "desc": "穿透注能层数上限+1\\n\\n每层穿透注能提供额外5%的抗性穿透",
+          "desc": "穿透注能层数上限+1",
           "random": false,
           "poolId": "102602"
         },
         {
           "refId": "102609",
           "name": "混乱注能层数增加",
-          "desc": "混乱注能层数上限+1\\n\\n每层混乱注能提供额外7.5%的异常状态效果",
+          "desc": "混乱注能层数上限+1",
           "random": false,
           "poolId": "102602"
         },
         {
           "refId": "102610",
           "name": "迅捷注能层数增加",
-          "desc": "迅捷注能层数上限+1\\n\\n每层迅捷注能提供额外4%的攻/施法速度和额外1%的移动速度",
+          "desc": "迅捷注能层数上限+1",
           "random": false,
           "poolId": "102602"
         },
@@ -9916,7 +10055,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0020",
+      "id": "EQ0021",
       "name": "闪电敕令 - 鞣制靴",
       "type": "鞋子",
       "effects": [
@@ -9987,7 +10126,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0021",
+      "id": "EQ0022",
       "name": "追风 - 符文靴",
       "type": "鞋子",
       "effects": [
@@ -10044,7 +10183,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0022",
+      "id": "EQ0023",
       "name": "烈火行军 - 符文靴",
       "type": "鞋子",
       "effects": [
@@ -10115,7 +10254,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0023",
+      "id": "EQ0024",
       "name": "苦行便鞋 - 符文靴",
       "type": "鞋子",
       "effects": [
@@ -10142,8 +10281,8 @@ window.__AUTO_IMPORT_DATA__ = {
         },
         {
           "refId": "102004",
-          "name": "每移动20米可以获得一层毁灭注能",
-          "desc": "每移动20米可以获得一层毁灭注能\\n\\n每层毁灭注能提供额外5%的技能倍率",
+          "name": "每移动10米可以获得一层洞察注能",
+          "desc": "每移动10米可以获得一层洞察注能",
           "random": false,
           "poolId": "102004"
         }
@@ -10186,7 +10325,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0024",
+      "id": "EQ0025",
       "name": "融入元素 - 符文靴",
       "type": "鞋子",
       "effects": [
@@ -10207,14 +10346,14 @@ window.__AUTO_IMPORT_DATA__ = {
         {
           "refId": "104503",
           "name": "装备-融入元素1",
-          "desc": "当站在元素地面上时，移动速度提高0~1",
+          "desc": "当站在元素地面上时，移动速度提高60% 0~1",
           "random": false,
           "poolId": "104503"
         },
         {
           "refId": "104504",
           "name": "装备-融入元素2",
-          "desc": "当站在元素地面上时，对应元素的伤害额外提高0~1",
+          "desc": "当站在元素地面上时，对应元素的伤害额外提高40% 0~1",
           "random": false,
           "poolId": "104504"
         }
@@ -10257,7 +10396,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0025",
+      "id": "EQ0026",
       "name": "轰天雷 - 铸铁护手",
       "type": "手套",
       "effects": [
@@ -10328,7 +10467,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0026",
+      "id": "EQ0027",
       "name": "元素之握 - 铸铁护手",
       "type": "手套",
       "effects": [
@@ -10413,7 +10552,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0027",
+      "id": "EQ0028",
       "name": "刺骨之握 - 铸铁护手",
       "type": "手套",
       "effects": [
@@ -10484,7 +10623,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0028",
+      "id": "EQ0029",
       "name": "沉重掌控 - 铸铁护手",
       "type": "手套",
       "effects": [
@@ -10498,7 +10637,7 @@ window.__AUTO_IMPORT_DATA__ = {
         {
           "refId": "101202",
           "name": "攻击速度提高",
-          "desc": "攻击速度提高7.00%~1.30%",
+          "desc": "攻击速度提高7.00%~13.00%",
           "random": false,
           "poolId": "101202"
         },
@@ -10512,7 +10651,7 @@ window.__AUTO_IMPORT_DATA__ = {
         {
           "refId": "101204",
           "name": "对处于冻结状态的敌人伤害额外提高",
-          "desc": "对处于冻结状态的敌人伤害额外提高20.00%~30.00%",
+          "desc": "对处于冻结状态的敌人伤害额外提高50.00%~100.00%",
           "random": false,
           "poolId": "101204"
         }
@@ -10555,7 +10694,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0029",
+      "id": "EQ0030",
       "name": "快速攻手 - 铸铁护手",
       "type": "手套",
       "effects": [
@@ -10626,49 +10765,49 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0030",
+      "id": "EQ0031",
       "name": "千锋 - 铸铁护手",
       "type": "手套",
       "effects": [
         {
           "refId": "104201",
           "name": "装备-连携点额外效果范围",
-          "desc": "装备-连携点额外效果范围 0",
+          "desc": "每点连击点获得额外效果 0",
           "random": false,
           "poolId": "104201"
         },
         {
           "refId": "104202",
           "name": "装备-连携点额外效果-范围数值",
-          "desc": "每点连击点获得额外5.00%~10.00%的技能范围提高",
+          "desc": "技能范围额外提高5.00%~10.00%",
           "random": false,
           "poolId": "104202"
         },
         {
           "refId": "104203",
           "name": "装备-连击点额外效果-暴击伤害提高",
-          "desc": "装备-连击点额外效果-暴击伤害提高 0",
+          "desc": "每点连击点获得额外效果 0",
           "random": false,
           "poolId": "104203"
         },
         {
           "refId": "104204",
           "name": "装备-连击点额外效果-暴击伤害提高-数值",
-          "desc": "每点连击点获得5.00%~10.00%的额外攻击暴击伤害提高",
+          "desc": "攻击暴击伤害额外提高5.00%~10.00%",
           "random": false,
           "poolId": "104204"
         },
         {
           "refId": "104205",
           "name": "装备-连击点额外效果-攻击伤害提高",
-          "desc": "装备-连击点额外效果-攻击伤害提高 0",
+          "desc": "每点连击点获得额外效果 0",
           "random": false,
           "poolId": "104205"
         },
         {
           "refId": "104206",
           "name": "装备-连击点额外效果-攻击伤害提高-数值",
-          "desc": "每点连击点获得3.00%~7.00%额外攻击伤害提高",
+          "desc": "攻击伤害额外提高3.00%~7.00%",
           "random": false,
           "poolId": "104206"
         }
@@ -10725,7 +10864,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0031",
+      "id": "EQ0032",
       "name": "寒冰血脉 - 皮制护手",
       "type": "手套",
       "effects": [
@@ -10796,7 +10935,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0032",
+      "id": "EQ0033",
       "name": "蚀骨 - 皮制护手",
       "type": "手套",
       "effects": [
@@ -10867,14 +11006,14 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0033",
+      "id": "EQ0034",
       "name": "腐败精华 - 轻质护手",
       "type": "手套",
       "effects": [
         {
           "refId": "103801",
           "name": "暴击率提高",
-          "desc": "暴击率提高190.00%~130.00%",
+          "desc": "暴击率提高130.00%~190.00%",
           "random": false,
           "poolId": "103801"
         },
@@ -10938,7 +11077,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0034",
+      "id": "EQ0035",
       "name": "炼金术士的徽记 - 精铁礼花",
       "type": "礼花",
       "effects": [
@@ -10966,7 +11105,7 @@ window.__AUTO_IMPORT_DATA__ = {
         {
           "refId": "103104",
           "name": "在使用药剂时，获得一层毁灭注能与洞察注能",
-          "desc": "在使用药剂时，获得一层毁灭注能与洞察注能\\n\\n每层毁灭注能提供额外5%的技能倍率\\n\\n每层洞察注能提供额外3.5%的暴击率和额外2.5%的暴击伤害 0",
+          "desc": "在使用药剂时，获得一层毁灭注能与洞察注能 0",
           "random": false,
           "poolId": "103104"
         }
@@ -11009,7 +11148,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0035",
+      "id": "EQ0036",
       "name": "永生 - 宝石礼花",
       "type": "礼花",
       "effects": [
@@ -11080,7 +11219,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0036",
+      "id": "EQ0037",
       "name": "冰霜之心 - 宝石礼花",
       "type": "礼花",
       "effects": [
@@ -11151,7 +11290,78 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0037",
+      "id": "EQ0038",
+      "name": "巫妖的护命匣 - 鹅绒礼花",
+      "type": "礼花",
+      "effects": [
+        {
+          "refId": "105401",
+          "name": "装备-护命匣",
+          "desc": "你造成的诅咒拥有无限的持续时间 0",
+          "random": false,
+          "poolId": "105401"
+        },
+        {
+          "refId": "105402",
+          "name": "诅咒效果提高",
+          "desc": "诅咒效果提高10.00%~20.00%",
+          "random": false,
+          "poolId": "105402"
+        },
+        {
+          "refId": "105403",
+          "name": "持续时间提高",
+          "desc": "持续时间提高22.00%~38.00%",
+          "random": false,
+          "poolId": "105403"
+        },
+        {
+          "refId": "105404",
+          "name": "混沌抗性",
+          "desc": "混沌抗性增加12.00%~18.00%",
+          "random": false,
+          "poolId": "105404"
+        }
+      ],
+      "poolGroups": [
+        {
+          "poolId": "105401",
+          "ids": [
+            "105401"
+          ],
+          "total": 1
+        },
+        {
+          "poolId": "105402",
+          "ids": [
+            "105402"
+          ],
+          "total": 1
+        },
+        {
+          "poolId": "105403",
+          "ids": [
+            "105403"
+          ],
+          "total": 1
+        },
+        {
+          "poolId": "105404",
+          "ids": [
+            "105404"
+          ],
+          "total": 1
+        }
+      ],
+      "sourceId": "1700103",
+      "isNew": true,
+      "source": "sync",
+      "quality": "6",
+      "icon": "zhuangbei/105/601",
+      "spIcon": ""
+    },
+    {
+      "id": "EQ0039",
       "name": "神意 - 华丽礼花",
       "type": "礼花",
       "effects": [
@@ -11370,7 +11580,78 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0038",
+      "id": "EQ0040",
+      "name": "炽热意志 - 宝石耳环",
+      "type": "耳环",
+      "effects": [
+        {
+          "refId": "105301",
+          "name": "基础生命",
+          "desc": "基础生命增加240~360",
+          "random": false,
+          "poolId": "105301"
+        },
+        {
+          "refId": "105302",
+          "name": "点燃概率",
+          "desc": "点燃概率增加20.00%~40.00%",
+          "random": false,
+          "poolId": "105302"
+        },
+        {
+          "refId": "105303",
+          "name": "火焰伤害提高",
+          "desc": "火焰伤害提高110.00%~160.00%",
+          "random": false,
+          "poolId": "105303"
+        },
+        {
+          "refId": "105304",
+          "name": "装备-非元素伤害转换为火焰伤害",
+          "desc": "非元素伤害100%转换为火焰伤害",
+          "random": false,
+          "poolId": "105304"
+        }
+      ],
+      "poolGroups": [
+        {
+          "poolId": "105301",
+          "ids": [
+            "105301"
+          ],
+          "total": 1
+        },
+        {
+          "poolId": "105302",
+          "ids": [
+            "105302"
+          ],
+          "total": 1
+        },
+        {
+          "poolId": "105303",
+          "ids": [
+            "105303"
+          ],
+          "total": 1
+        },
+        {
+          "poolId": "105304",
+          "ids": [
+            "105304"
+          ],
+          "total": 1
+        }
+      ],
+      "sourceId": "1800102",
+      "isNew": true,
+      "source": "sync",
+      "quality": "6",
+      "icon": "zhuangbei/109/701",
+      "spIcon": ""
+    },
+    {
+      "id": "EQ0041",
       "name": "风暴之心 - 珠光耳环",
       "type": "耳环",
       "effects": [
@@ -11391,14 +11672,14 @@ window.__AUTO_IMPORT_DATA__ = {
         {
           "refId": "103703",
           "name": "装备-迅捷注能大于X层，旋风技能cd为零",
-          "desc": "当迅捷注能≥5层时，旋风技能的冷却时间为0\\n\\n每层迅捷注能提供额外4%的攻/施法速度和额外1%的移动速度",
+          "desc": "当迅捷注能≥5层时，旋风技能的冷却时间为0",
           "random": false,
           "poolId": "103703"
         },
         {
           "refId": "103704",
           "name": "迅捷注能会扣血",
-          "desc": "每层[迅捷注能]会每秒扣除100点生命\\n\\n每层迅捷注能提供额外4%的攻/施法速度和额外1%的移动速度 10000.00%",
+          "desc": "每层[迅捷注能]会每秒扣除100点生命 10000.00%",
           "random": false,
           "poolId": "103704"
         }
@@ -11441,7 +11722,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0039",
+      "id": "EQ0042",
       "name": "怨毒 - 珠光耳环",
       "type": "耳环",
       "effects": [
@@ -11512,7 +11793,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0040",
+      "id": "EQ0043",
       "name": "旋流之心 - 精铁项链",
       "type": "项链",
       "effects": [
@@ -11583,28 +11864,28 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0041",
+      "id": "EQ0044",
       "name": "分形 - 精铁项链",
       "type": "项链",
       "effects": [
         {
           "refId": "101601",
           "name": "幻影数量增加",
-          "desc": "幻影数量增加0~1",
+          "desc": "幻影数量增加0~2",
           "random": false,
           "poolId": "101601"
         },
         {
           "refId": "101602",
-          "name": "幻影持续时间提高",
-          "desc": "幻影持续时间提高0.00%~100.00%",
+          "name": "幻影技能额外伤害",
+          "desc": "幻影技能伤害额外提高40.00%~50.00%",
           "random": false,
           "poolId": "101602"
         },
         {
           "refId": "101603",
           "name": "法术格挡率",
-          "desc": "法术格挡率增加12.00%~18.00%",
+          "desc": "法术格挡率增加25.00%~35.00%",
           "random": false,
           "poolId": "101603"
         },
@@ -11654,7 +11935,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0042",
+      "id": "EQ0045",
       "name": "闪电桎梏 - 精铁项链",
       "type": "项链",
       "effects": [
@@ -11725,7 +12006,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0043",
+      "id": "EQ0046",
       "name": "全知者的信念 - 精铁项链",
       "type": "项链",
       "effects": [
@@ -11814,7 +12095,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0044",
+      "id": "EQ0047",
       "name": "无悔决心 - 宝石项链",
       "type": "项链",
       "effects": [
@@ -11885,7 +12166,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0045",
+      "id": "EQ0048",
       "name": "凛冬寒风 - 宝石项链",
       "type": "项链",
       "effects": [
@@ -11956,7 +12237,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0046",
+      "id": "EQ0049",
       "name": "狩猎礼节 - 翡翠项链",
       "type": "项链",
       "effects": [
@@ -11970,7 +12251,7 @@ window.__AUTO_IMPORT_DATA__ = {
         {
           "refId": "102902",
           "name": "装备-狩猎礼节",
-          "desc": "每层洞察注能使得暴击伤害提高5.00%~10.00%\\n\\n每层洞察注能提供额外3.5%的暴击率和额外2.5%的暴击伤害",
+          "desc": "每层洞察注能使得暴击伤害提高5.00%~10.00%",
           "random": false,
           "poolId": "102902"
         },
@@ -11984,7 +12265,7 @@ window.__AUTO_IMPORT_DATA__ = {
         {
           "refId": "102904",
           "name": "洞察注能层数增加",
-          "desc": "洞察注能层数上限+1\\n\\n每层洞察注能提供额外3.5%的暴击率和额外2.5%的暴击伤害",
+          "desc": "洞察注能层数上限+1",
           "random": false,
           "poolId": "102904"
         }
@@ -12027,7 +12308,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0047",
+      "id": "EQ0050",
       "name": "自然之心 - 翡翠项链",
       "type": "项链",
       "effects": [
@@ -12048,7 +12329,7 @@ window.__AUTO_IMPORT_DATA__ = {
         {
           "refId": "104603",
           "name": "传奇装备-自然之心1",
-          "desc": "敌人每受到一种元素异常状态影响，攻击提高80.00%~100.00%",
+          "desc": "敌人每受到一种元素异常状态影响，伤害提高80.00%~100.00%",
           "random": false,
           "poolId": "104603"
         },
@@ -12098,7 +12379,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0048",
+      "id": "EQ0051",
       "name": "冰亡 - 护法戒指",
       "type": "戒指",
       "effects": [
@@ -12169,7 +12450,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0049",
+      "id": "EQ0052",
       "name": "火焰纹章 - 护法戒指",
       "type": "戒指",
       "effects": [
@@ -12240,7 +12521,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0050",
+      "id": "EQ0053",
       "name": "碎魔晶 - 护法戒指",
       "type": "戒指",
       "effects": [
@@ -12268,7 +12549,7 @@ window.__AUTO_IMPORT_DATA__ = {
         {
           "refId": "102204",
           "name": "毁灭注能层数增加",
-          "desc": "毁灭注能层数上限+1\\n\\n每层毁灭注能提供额外5%的技能倍率",
+          "desc": "毁灭注能层数上限+1",
           "random": false,
           "poolId": "102204"
         }
@@ -12311,7 +12592,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "spIcon": ""
     },
     {
-      "id": "EQ0051",
+      "id": "EQ0054",
       "name": "风行之戒 - 护法戒指",
       "type": "戒指",
       "effects": [
@@ -12325,14 +12606,14 @@ window.__AUTO_IMPORT_DATA__ = {
         {
           "refId": "105002",
           "name": "迅捷注能提高投射物速度",
-          "desc": "每层迅捷注能可以使投射物速度提高70.00%~13.00%\\n\\n每层迅捷注能提供额外4%的攻/施法速度和额外1%的移动速度",
+          "desc": "每层迅捷注能可以使投射物速度提高7.00%~13.00%",
           "random": false,
           "poolId": "105002"
         },
         {
           "refId": "105003",
           "name": "迅捷注能层数增加",
-          "desc": "迅捷注能层数上限+1\\n\\n每层迅捷注能提供额外4%的攻/施法速度和额外1%的移动速度",
+          "desc": "迅捷注能层数上限+1",
           "random": false,
           "poolId": "105003"
         },
@@ -12427,7 +12708,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "GEM0003",
       "name": "集中伤害Ⅰ",
       "type": "辅助宝石",
-      "desc": "辅助有范围标签的技能，使其范围总降50%，造成的伤害额外提高15%",
+      "desc": "辅助有范围标签的技能，使其范围总降50%，造成的伤害额外提高25%",
       "effects": [
         {
           "refId": "10037"
@@ -12565,8 +12846,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "102801",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/panxuan",
-      "iconSrc": "baoshi/panxuan"
+      "icon": "baoshi/yuansumaichong",
+      "iconSrc": "baoshi/yuansumaichong"
     },
     {
       "id": "GEM0011",
@@ -12582,8 +12863,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "104001",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/dongjie",
-      "iconSrc": "baoshi/dongjie"
+      "icon": "baoshi/binglengchongji",
+      "iconSrc": "baoshi/binglengchongji"
     },
     {
       "id": "GEM0012",
@@ -12824,8 +13105,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "102501",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/chenzhonghuiwu1",
-      "iconSrc": "baoshi/chenzhonghuiwu1"
+      "icon": "baoshi/liuxueqianghua1",
+      "iconSrc": "baoshi/liuxueqianghua1"
     },
     {
       "id": "GEM0025",
@@ -12844,8 +13125,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "102601",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/huoyanpianzhuan",
-      "iconSrc": "baoshi/huoyanpianzhuan"
+      "icon": "baoshi/dianranqianghua1",
+      "iconSrc": "baoshi/dianranqianghua1"
     },
     {
       "id": "GEM0026",
@@ -12864,8 +13145,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "102701",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/wubiannengliang1",
-      "iconSrc": "baoshi/wubiannengliang1"
+      "icon": "baoshi/gandianqianghua1",
+      "iconSrc": "baoshi/gandianqianghua1"
     },
     {
       "id": "GEM0027",
@@ -12884,8 +13165,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "102901",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/baowei",
-      "iconSrc": "baoshi/baowei"
+      "icon": "baoshi/wulichuantou",
+      "iconSrc": "baoshi/wulichuantou"
     },
     {
       "id": "GEM0028",
@@ -12904,8 +13185,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "103001",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/chenzhonghuiwu",
-      "iconSrc": "baoshi/chenzhonghuiwu"
+      "icon": "baoshi/huoyanchuantou",
+      "iconSrc": "baoshi/huoyanchuantou"
     },
     {
       "id": "GEM0029",
@@ -12924,8 +13205,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "103101",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/yinghanershang1",
-      "iconSrc": "baoshi/yinghanershang1"
+      "icon": "baoshi/binglengchuantou",
+      "iconSrc": "baoshi/binglengchuantou"
     },
     {
       "id": "GEM0030",
@@ -12944,8 +13225,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "103201",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/wubiannengliang",
-      "iconSrc": "baoshi/wubiannengliang"
+      "icon": "baoshi/shandianchuantou",
+      "iconSrc": "baoshi/shandianchuantou"
     },
     {
       "id": "GEM0031",
@@ -12964,8 +13245,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "103301",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/mengdu",
-      "iconSrc": "baoshi/mengdu"
+      "icon": "baoshi/hundunchuantou",
+      "iconSrc": "baoshi/hundunchuantou"
     },
     {
       "id": "GEM0032",
@@ -12984,8 +13265,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "103401",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/fanweijizhong",
-      "iconSrc": "baoshi/fanweijizhong"
+      "icon": "baoshi/jingzhunqianghua",
+      "iconSrc": "baoshi/jingzhunqianghua"
     },
     {
       "id": "GEM0033",
@@ -13004,8 +13285,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "103501",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/duhua",
-      "iconSrc": "baoshi/duhua"
+      "icon": "baoshi/zhongjie",
+      "iconSrc": "baoshi/zhongjie"
     },
     {
       "id": "GEM0034",
@@ -13024,8 +13305,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "103801",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/fanweikuoda",
-      "iconSrc": "baoshi/fanweikuoda"
+      "icon": "baoshi/liesha",
+      "iconSrc": "baoshi/liesha"
     },
     {
       "id": "GEM0035",
@@ -13044,8 +13325,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "103901",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/duochongfanwei",
-      "iconSrc": "baoshi/duochongfanwei"
+      "icon": "baoshi/ruodianguancha",
+      "iconSrc": "baoshi/ruodianguancha"
     },
     {
       "id": "GEM0036",
@@ -13071,13 +13352,13 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "GEM0037",
       "name": "多重投射",
       "type": "辅助宝石",
-      "desc": "辅助有触发标签的技能，使其伤害总降20%，重复使用技能3次，不能对同一目标使用",
+      "desc": "辅助有回响标签的技能，使其伤害总降20%，并在一个范围内重复生成3次技能效果",
       "effects": [
         {
           "refId": "10036"
         }
       ],
-      "rank": "3",
+      "rank": "2",
       "sourceId": "100801",
       "isNew": true,
       "source": "sync",
@@ -13178,8 +13459,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "103601",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/yuansujunxie",
-      "iconSrc": "baoshi/yuansujunxie"
+      "icon": "baoshi/baojizhuanhua",
+      "iconSrc": "baoshi/baojizhuanhua"
     },
     {
       "id": "GEM0043",
@@ -13346,8 +13627,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "103701",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/huoyanpianzhuan",
-      "iconSrc": "baoshi/huoyanpianzhuan"
+      "icon": "baoshi/huoyanbaofa",
+      "iconSrc": "baoshi/huoyanbaofa"
     },
     {
       "id": "GEM0052",
@@ -13390,13 +13671,13 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "GEM0054",
       "name": "冷却缩减Ⅱ",
       "type": "辅助宝石",
-      "desc": "辅助技能，使其冷却回复率增加25%，造成的伤害额外提高15%",
+      "desc": "辅助技能，使其冷却回复率增加30%，造成的伤害额外提高15%",
       "effects": [
         {
           "refId": "10146"
         },
         {
-          "refId": "[[11037,0.25]]"
+          "refId": "[[11037,0.3]]"
         }
       ],
       "rank": "5",
@@ -13514,8 +13795,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "102502",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/chenzhonghuiwu2",
-      "iconSrc": "baoshi/chenzhonghuiwu2"
+      "icon": "baoshi/liuxueqianghua2",
+      "iconSrc": "baoshi/liuxueqianghua2"
     },
     {
       "id": "GEM0061",
@@ -13534,8 +13815,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "102602",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/huoyanpianzhuan",
-      "iconSrc": "baoshi/huoyanpianzhuan"
+      "icon": "baoshi/dianranqianghua2",
+      "iconSrc": "baoshi/dianranqianghua2"
     },
     {
       "id": "GEM0062",
@@ -13554,8 +13835,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "102702",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/wubiannengliang2",
-      "iconSrc": "baoshi/wubiannengliang2"
+      "icon": "baoshi/gandianqianghua2",
+      "iconSrc": "baoshi/gandianqianghua2"
     },
     {
       "id": "GEM0063",
@@ -13574,8 +13855,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "102401",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/duochongfanwei",
-      "iconSrc": "baoshi/duochongfanwei"
+      "icon": "baoshi/baojishishifang",
+      "iconSrc": "baoshi/baojishishifang"
     },
     {
       "id": "GEM0064",
@@ -13594,8 +13875,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "102402",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/binglengpianzhuan",
-      "iconSrc": "baoshi/binglengpianzhuan"
+      "icon": "baoshi/yidongshishifang",
+      "iconSrc": "baoshi/yidongshishifang"
     },
     {
       "id": "GEM0065",
@@ -13614,8 +13895,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "102403",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/xinxingtoushe",
-      "iconSrc": "baoshi/xinxingtoushe"
+      "icon": "baoshi/gedangshishifang",
+      "iconSrc": "baoshi/gedangshishifang"
     },
     {
       "id": "GEM0066",
@@ -13634,8 +13915,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "104101",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/shandianpianzhuan",
-      "iconSrc": "baoshi/shandianpianzhuan"
+      "icon": "baoshi/shandianlingyu",
+      "iconSrc": "baoshi/shandianlingyu"
     },
     {
       "id": "GEM0067",
@@ -13654,8 +13935,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "104201",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/chixuyanchang",
-      "iconSrc": "baoshi/chixuyanchang"
+      "icon": "baoshi/xiaoneng",
+      "iconSrc": "baoshi/xiaoneng"
     },
     {
       "id": "GEM0068",
@@ -13671,8 +13952,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "104301",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/duochongfanwei",
-      "iconSrc": "baoshi/duochongfanwei"
+      "icon": "baoshi/guanghuanzengfu",
+      "iconSrc": "baoshi/guanghuanzengfu"
     },
     {
       "id": "GEM0069",
@@ -13688,8 +13969,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "104401",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/duochongfanwei",
-      "iconSrc": "baoshi/duochongfanwei"
+      "icon": "baoshi/zuzouzengfu",
+      "iconSrc": "baoshi/zuzouzengfu"
     },
     {
       "id": "GEM0070",
@@ -13705,8 +13986,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "104501",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/baowei",
-      "iconSrc": "baoshi/baowei"
+      "icon": "baoshi/wulijingtong",
+      "iconSrc": "baoshi/wulijingtong"
     },
     {
       "id": "GEM0071",
@@ -13722,8 +14003,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "104601",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/chenzhonghuiwu",
-      "iconSrc": "baoshi/chenzhonghuiwu"
+      "icon": "baoshi/huoyanjingtong",
+      "iconSrc": "baoshi/huoyanjingtong"
     },
     {
       "id": "GEM0072",
@@ -13739,8 +14020,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "104701",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/yinghanershang1",
-      "iconSrc": "baoshi/yinghanershang1"
+      "icon": "baoshi/binglengjingtong",
+      "iconSrc": "baoshi/binglengjingtong"
     },
     {
       "id": "GEM0073",
@@ -13756,8 +14037,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "104801",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/wubiannengliang",
-      "iconSrc": "baoshi/wubiannengliang"
+      "icon": "baoshi/shandianjingtong",
+      "iconSrc": "baoshi/shandianjingtong"
     },
     {
       "id": "GEM0074",
@@ -13773,8 +14054,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "sourceId": "104901",
       "isNew": true,
       "source": "sync",
-      "icon": "baoshi/mengdu",
-      "iconSrc": "baoshi/mengdu"
+      "icon": "baoshi/hundunjingtong",
+      "iconSrc": "baoshi/hundunjingtong"
     },
     {
       "id": "GEM0075",
@@ -13829,7 +14110,7 @@ window.__AUTO_IMPORT_DATA__ = {
     },
     {
       "id": "GEM0078",
-      "name": "全身贯注",
+      "name": "光辉意义",
       "type": "辅助宝石",
       "desc": "若自身光环效果大于等于2时，被辅助的技能，光环效果额外提高30%",
       "effects": [
@@ -13930,7 +14211,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "",
       "name": "旋风斩",
       "type": "主动技能",
-      "desc": "对自身一定范围内的敌人造成一次242%物理伤害\n当该技能拥有物理伤害转对应元素伤害几率时，会有对应几率获得80%匹配的元素额外伤害，且该次视为可浸染的旋风",
+      "desc": "对自身一定范围内的敌人造成一次242%物理伤害。\n当拥有物理转元素伤害几率时，会有几率获得相应的80%元素额外伤害，并获得元素形态。\n旋风斩获得的元素形态，可使其他旋风技能获得其一样的元素形态。",
       "sourceId": "1110000040",
       "tags": {
         "main": "攻击",
@@ -13955,9 +14236,9 @@ window.__AUTO_IMPORT_DATA__ = {
     },
     {
       "id": "",
-      "name": "月光斩一段",
+      "name": "月光斩",
       "type": "主动技能",
-      "desc": "对前方小范围的敌人快速造成两次62%物理伤害。\n物理伤害的80%转化为冰冷伤害\n攻击冻结敌人时会出现月光残影，对范围内敌人造成117%冰冷伤害",
+      "desc": "对前方小范围的敌人快速造成两次71%物理伤害。\n物理伤害的80%转化为冰冷伤害\n根据剑刃几率会出现月光残影，对范围内敌人造成295%冰冷伤害\n该技能拥有默认20%的剑刃几率",
       "sourceId": "1110000010",
       "tags": {
         "main": "攻击",
@@ -13976,7 +14257,7 @@ window.__AUTO_IMPORT_DATA__ = {
           "refId": "1110000010"
         }
       ],
-      "skillCd": 600,
+      "skillCd": 0,
       "recourceType": 2,
       "recourceConsume": 1,
       "isNew": true,
@@ -14038,7 +14319,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "",
       "name": "冰霜新星",
       "type": "主动技能",
-      "desc": "自身一定范围内形成一圈冰刺，造成112%冰冷伤害，每3次释放，会造成一次更大范围的123.2%冰冷伤害",
+      "desc": "自身一定范围内形成一圈冰刺，造成112%冰冷伤害，每3次释放，会造成一次更大范围的358%冰冷伤害",
       "sourceId": "1120000132",
       "tags": {
         "main": "法术",
@@ -14065,7 +14346,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "",
       "name": "移形换影",
       "type": "被动技能",
-      "desc": "使用任意造成伤害后，在原地处生成“幻影”，幻影默认上限为2\n幻影造成原技能伤害的11%",
+      "desc": "使用任意造成伤害后，在原地处生成“幻影”，幻影默认上限为2\n幻影会使用你的技能1\n幻影造成原技能伤害的22%",
       "sourceId": "2120000011",
       "tags": {
         "main": "法术",
@@ -14099,7 +14380,6 @@ window.__AUTO_IMPORT_DATA__ = {
           "投射物",
           "物理",
           "范围",
-          "持续",
           "可重复",
           "15",
           "旋风"
@@ -14150,7 +14430,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "",
       "name": "混沌陨星",
       "type": "主动技能",
-      "desc": "在目标位置产生陨石冲击，造成范围73.5%混沌伤害，并产生一片中毒云雾，中毒强度基础值为生命值上限的20%；混沌云雾碰撞到点燃单位或者火焰子弹时，会对敌人产生爆炸造成大量136.5%火焰伤害",
+      "desc": "在目标位置产生陨石冲击，造成范围73.5%混沌伤害，并产生一片中毒云雾，中毒强度基础值为生命值上限的20%；混沌云雾碰撞到点燃单位或者火焰子弹时，会对敌人产生爆炸造成大量189%火焰伤害",
       "sourceId": "1120000140",
       "tags": {
         "main": "法术",
@@ -14202,7 +14482,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "",
       "name": "拔刀斩",
       "type": "主动技能",
-      "desc": "对前方大范围内的敌人造成伤害，造成169%物理伤害\n物理伤害的80%转化为冰冷伤害\n冻结效果提高100%",
+      "desc": "对前方大范围内的敌人造成伤害，造成208%物理伤害\n物理伤害的80%转化为冰冷伤害\n冻结效果提高100%",
       "sourceId": "1110000020",
       "tags": {
         "main": "攻击",
@@ -14277,7 +14557,7 @@ window.__AUTO_IMPORT_DATA__ = {
           "refId": "1120000050"
         }
       ],
-      "skillCd": 12000,
+      "skillCd": 16000,
       "recourceType": 2,
       "recourceConsume": 1,
       "isNew": true,
@@ -14313,7 +14593,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "",
       "name": "冰寒落刃",
       "type": "主动技能",
-      "desc": "进入冰寒落刃状态，使用冰冷近战技能击中敌人时会对目标敌人召唤1发剑影，造成67.5%冰冷伤害，冰寒落刃状态持续8秒\n1发剑影最多攻击5名敌人\n对冻结敌人伤害额外提高100%",
+      "desc": "进入冰寒落刃状态，使用冰冷近战技能击中敌人时会对目标敌人召唤固定1发剑影，造成67.5%冰冷伤害，冰寒落刃状态持续8秒\n1发剑影最多攻击5名敌人\n对冻结敌人伤害额外提高100%\n剑气技能的伤害既属于近战也属于投射物",
       "sourceId": "1140000010",
       "tags": {
         "main": "攻击",
@@ -14331,7 +14611,7 @@ window.__AUTO_IMPORT_DATA__ = {
           "refId": "1140000010"
         }
       ],
-      "skillCd": 20000,
+      "skillCd": 15000,
       "recourceType": null,
       "recourceConsume": null,
       "isNew": true,
@@ -14726,7 +15006,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "",
       "name": "附身电球",
       "type": "主动技能",
-      "desc": "召唤4个围绕自身盘旋的电球，电球在碰到敌人后会附着在敌人身上，每隔1.5秒对周围敌人造成{0}，每个电球可以生成3次电弧。",
+      "desc": "召唤3个围绕自身盘旋的电球，电球在接触到敌人后会附着在敌人身上，每隔1.5秒对周围敌人造成22.4%闪电伤害，每个电球可以生成2次电弧。",
       "sourceId": "1120000150",
       "tags": {
         "main": "法术",
@@ -14754,7 +15034,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "",
       "name": "火焰龙卷",
       "type": "主动技能",
-      "desc": "召唤一道可以跟随自身移动的火焰龙卷，对经过的敌人造成153%火焰伤害。\n火焰龙卷的数量无法被修改",
+      "desc": "召唤一道可以跟随自身移动的火焰龙卷，对经过的敌人造成120%火焰伤害。\n火焰龙卷的持续时间为15秒",
       "sourceId": "1120000170",
       "tags": {
         "main": "法术",
@@ -14783,7 +15063,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "",
       "name": "混沌剑阵",
       "type": "主动技能",
-      "desc": "随后隐入剑影中，对周围的敌人进行连斩，造成六段48%混沌伤害，混沌剑气的每次击中减少当前冷却的10%",
+      "desc": "随后隐入剑影中，对周围的敌人进行连斩，造成六段48%混沌伤害，混沌剑气的每次击中减少当前冷却的10%\n剑气技能的伤害既属于近战也属于投射物",
       "sourceId": "1110000100",
       "tags": {
         "main": "攻击",
@@ -14808,7 +15088,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "",
       "name": "我即闪电",
       "type": "主动技能",
-      "desc": "变身成为一个电球，碰撞敌人时造成153%闪电伤害，消耗闪电场中敌人的感电状态，产生一次雷击对敌人造成102%闪电伤害，每名敌人每秒只会产生一次雷击\n消耗当前拥有的所有毁灭注能，使雷击概率强化为闪电震荡，造成153%闪电伤害，每消耗一层毁灭注能，雷击强化概率增加20%",
+      "desc": "变身成为闪电之子，每秒对自身闪电领域内的中的所有敌人召唤一次雷击，造成86.4%闪电伤害，闪电领域持续5秒\n消耗当前拥有的所有洞察注能，使雷击概率强化为闪电震荡，造成108%闪电伤害。每消耗一层洞察注能，雷击强化概率增加20%，闪电伤害提高40%\n变身后移动速度加快50%\n闪电领域被视为闪电地面。",
       "sourceId": "1120000100",
       "tags": {
         "main": "法术",
@@ -14840,8 +15120,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "talentPoints": [
         {
           "id": "1003002",
-          "name": "偶尔漏电",
-          "desc": "攻击伤害击中时，有50%的几率触发10级[电圈]",
+          "name": "我麻了",
+          "desc": "对自身造成感电效果，攻击速度/施法速度提高50%",
           "occupation": 2,
           "viewPos": {
             "x": 240,
@@ -14849,13 +15129,13 @@ window.__AUTO_IMPORT_DATA__ = {
           },
           "size": 2,
           "icon": "✨",
-          "iconSrc": "talent/skill/baoxue",
+          "iconSrc": "talent/skill/kanpo",
           "linkPoint": "1003008|1003010|1003012"
         },
         {
           "id": "1003004",
-          "name": "我麻了",
-          "desc": "对自身造成感电效果，攻击速度/施法速度提高50%",
+          "name": "偶尔漏电",
+          "desc": "攻击伤害击中时，有50%的几率触发10级[电圈]",
           "occupation": 2,
           "viewPos": {
             "x": 0,
@@ -14863,7 +15143,7 @@ window.__AUTO_IMPORT_DATA__ = {
           },
           "size": 2,
           "icon": "✨",
-          "iconSrc": "talent/skill/kanpo",
+          "iconSrc": "talent/skill/baoxue",
           "linkPoint": "1003010"
         },
         {
@@ -14897,7 +15177,7 @@ window.__AUTO_IMPORT_DATA__ = {
         {
           "id": "1003010",
           "name": "唯快不破",
-          "desc": "第一个技能获得攻击速度额外提高20%",
+          "desc": "第一个技能获得攻击速度额外提高35%",
           "occupation": 2,
           "viewPos": {
             "x": 0,
@@ -15079,7 +15359,7 @@ window.__AUTO_IMPORT_DATA__ = {
         {
           "id": "1007006",
           "name": "内在潜力",
-          "desc": "增加当前注能上限总层数150%的抗性穿透效果",
+          "desc": "增加当前注能上限总层数300%的抗性穿透效果",
           "occupation": 4,
           "viewPos": {
             "x": -42,
@@ -15155,8 +15435,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "talentPoints": [
         {
           "id": "1004002",
-          "name": "幻影疾咏",
-          "desc": "+40%“幻影”的施法速度",
+          "name": "幻影重重",
+          "desc": "幻影数量+1，幻影残响的幻影上限+1",
           "occupation": 5,
           "viewPos": {
             "x": 0,
@@ -15170,7 +15450,7 @@ window.__AUTO_IMPORT_DATA__ = {
         {
           "id": "1004004",
           "name": "幻影残响",
-          "desc": "使用法术技能造成伤害后，在原地生成“幻影”，持续4秒，冷却10秒，幻影上限为1\\n幻影造成原技能伤害的70%",
+          "desc": "使用法术技能造成伤害后，在原地生成“幻影”，持续4秒，冷却10秒，幻影上限为1\\n幻影造成原技能伤害的80%",
           "occupation": 5,
           "viewPos": {
             "x": 0,
@@ -15192,7 +15472,7 @@ window.__AUTO_IMPORT_DATA__ = {
           },
           "size": 2,
           "icon": "✨",
-          "iconSrc": "talent/skill/huanying05",
+          "iconSrc": "talent/skill/huanying07",
           "linkPoint": "1004004"
         },
         {
@@ -15211,8 +15491,8 @@ window.__AUTO_IMPORT_DATA__ = {
         },
         {
           "id": "1004010",
-          "name": "幻影重重",
-          "desc": "幻影数量+1，幻影残响的幻影上限+1",
+          "name": "幻影疾咏",
+          "desc": "+40%“幻影”的施法速度",
           "occupation": 5,
           "viewPos": {
             "x": 0,
@@ -15226,7 +15506,7 @@ window.__AUTO_IMPORT_DATA__ = {
         {
           "id": "1004012",
           "name": "常驻分身",
-          "desc": "自身无法释放核心技能，[幻影残响]产生的幻影变更为常驻形态，且所有幻影跟随移动并释放核心技能1",
+          "desc": "幻影额外伤害，自身无法释放核心技能，[幻影残响]产生的幻影变更为常驻形态，且所有幻影跟随移动并释放核心技能1",
           "occupation": 5,
           "viewPos": {
             "x": -240,
@@ -15234,13 +15514,13 @@ window.__AUTO_IMPORT_DATA__ = {
           },
           "size": 2,
           "icon": "✨",
-          "iconSrc": "talent/skill/huanying04",
+          "iconSrc": "talent/skill/huanying05",
           "linkPoint": "1004002"
         },
         {
           "id": "1004014",
           "name": "归一",
-          "desc": "你的分身技能仅能产生一个幻影，每个幻影数量会增加该幻影的25%的体型和50%的技能范围效果，幻影额外造成20%伤害",
+          "desc": "你的分身技能仅能产生一个幻影，每个幻影数量会增加该幻影的25%的体型；技能范围+20%效果\\n幻影额外造成{0}伤害",
           "occupation": 5,
           "viewPos": {
             "x": 240,
@@ -15248,7 +15528,7 @@ window.__AUTO_IMPORT_DATA__ = {
           },
           "size": 2,
           "icon": "✨",
-          "iconSrc": "talent/skill/huanying05",
+          "iconSrc": "talent/skill/huanying04",
           "linkPoint": "1004002"
         }
       ]
@@ -15475,9 +15755,9 @@ window.__AUTO_IMPORT_DATA__ = {
       "advanceRequireBasePoint": 3,
       "coreRequireAdvancePoint": 9,
       "coreTalentLimit": 1,
-      "total": 23,
+      "total": 24,
       "baseCount": 13,
-      "advanceCount": 7,
+      "advanceCount": 8,
       "coreCount": 3,
       "points": [
         {
@@ -15749,7 +16029,7 @@ window.__AUTO_IMPORT_DATA__ = {
         {
           "id": "1001202",
           "name": "进阶天赋",
-          "desc": "造成流血时，有7%几率获得伤害注能",
+          "desc": "造成流血时，有7%几率获得毁灭注能",
           "size": 2,
           "tier": "进阶天赋",
           "tierIndex": 2,
@@ -15763,7 +16043,9 @@ window.__AUTO_IMPORT_DATA__ = {
               "value": 0.07
             }
           ],
-          "stunt": []
+          "stunt": [
+            "2150000170"
+          ]
         },
         {
           "id": "1001203",
@@ -15853,6 +16135,25 @@ window.__AUTO_IMPORT_DATA__ = {
             {
               "id": "10214",
               "value": 0.3
+            }
+          ],
+          "stunt": []
+        },
+        {
+          "id": "1001208",
+          "name": "进阶天赋",
+          "desc": "对血量低于50%的敌人，伤害提高50%",
+          "size": 2,
+          "tier": "进阶天赋",
+          "tierIndex": 2,
+          "icon": "🔶",
+          "iconSrc": "talent/common_2/wulishanghai",
+          "maxLv": 3,
+          "attr": [],
+          "affix": [
+            {
+              "id": "10358",
+              "value": 0.5
             }
           ],
           "stunt": []
@@ -16192,11 +16493,13 @@ window.__AUTO_IMPORT_DATA__ = {
           "attr": [],
           "affix": [
             {
-              "id": "10343",
+              "id": "10342",
               "value": 0.07
             }
           ],
-          "stunt": []
+          "stunt": [
+            "2150000180"
+          ]
         },
         {
           "id": "1002203",
@@ -16690,11 +16993,13 @@ window.__AUTO_IMPORT_DATA__ = {
           "attr": [],
           "affix": [
             {
-              "id": "10342",
+              "id": "10343",
               "value": 0.07
             }
           ],
-          "stunt": []
+          "stunt": [
+            "2150000220"
+          ]
         },
         {
           "id": "1003203",
@@ -16794,18 +17099,18 @@ window.__AUTO_IMPORT_DATA__ = {
         {
           "id": "1003208",
           "name": "进阶天赋",
-          "desc": "击中敌人时有15%的概率抗性反转",
+          "desc": "击中敌人时有6%的概率抗性反转",
           "size": 2,
           "tier": "进阶天赋",
           "tierIndex": 2,
           "icon": "🔶",
           "iconSrc": "talent/common_2/huoyanshanghai",
-          "maxLv": 1,
+          "maxLv": 3,
           "attr": [],
           "affix": [
             {
               "id": "10330",
-              "value": 0.15
+              "value": 0.06
             }
           ],
           "stunt": []
@@ -16882,8 +17187,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "advanceRequireBasePoint": 3,
       "coreRequireAdvancePoint": 9,
       "coreTalentLimit": 1,
-      "total": 23,
-      "baseCount": 12,
+      "total": 24,
+      "baseCount": 13,
       "advanceCount": 8,
       "coreCount": 3,
       "points": [
@@ -17124,6 +17429,25 @@ window.__AUTO_IMPORT_DATA__ = {
           "stunt": []
         },
         {
+          "id": "1004113",
+          "name": "基础天赋",
+          "desc": "注能的持续时间提高",
+          "size": 1,
+          "tier": "基础天赋",
+          "tierIndex": 1,
+          "icon": "🔶",
+          "iconSrc": "talent/common_1/shandianshanghaikangxing",
+          "maxLv": 9,
+          "attr": [],
+          "affix": [
+            {
+              "id": "10142",
+              "value": 0.05
+            }
+          ],
+          "stunt": []
+        },
+        {
           "id": "1004201",
           "name": "进阶天赋",
           "desc": "闪电技能等级增加1",
@@ -17159,7 +17483,9 @@ window.__AUTO_IMPORT_DATA__ = {
               "value": 0.07
             }
           ],
-          "stunt": []
+          "stunt": [
+            "2150000190"
+          ]
         },
         {
           "id": "1004203",
@@ -17256,7 +17582,7 @@ window.__AUTO_IMPORT_DATA__ = {
         {
           "id": "1004208",
           "name": "进阶天赋",
-          "desc": "周围有精英敌人时，施法速度/攻击速度提高20%",
+          "desc": "周围有精英敌人时，施法速度/攻击速度提高30%",
           "size": 2,
           "tier": "进阶天赋",
           "tierIndex": 2,
@@ -17327,7 +17653,7 @@ window.__AUTO_IMPORT_DATA__ = {
           "affix": [
             {
               "id": "10167",
-              "value": 0.01
+              "value": 3
             }
           ],
           "stunt": []
@@ -17344,9 +17670,9 @@ window.__AUTO_IMPORT_DATA__ = {
       "advanceRequireBasePoint": 3,
       "coreRequireAdvancePoint": 9,
       "coreTalentLimit": 1,
-      "total": 22,
+      "total": 24,
       "baseCount": 12,
-      "advanceCount": 7,
+      "advanceCount": 9,
       "coreCount": 3,
       "points": [
         {
@@ -17613,7 +17939,9 @@ window.__AUTO_IMPORT_DATA__ = {
               "value": 0.07
             }
           ],
-          "stunt": []
+          "stunt": [
+            "2150000230"
+          ]
         },
         {
           "id": "1005203",
@@ -17711,6 +18039,41 @@ window.__AUTO_IMPORT_DATA__ = {
           "stunt": []
         },
         {
+          "id": "1005208",
+          "name": "进阶天赋",
+          "desc": "造成伤害时，敌人每有一种元素异常状态，伤害提高10%",
+          "size": 2,
+          "tier": "进阶天赋",
+          "tierIndex": 2,
+          "icon": "🔶",
+          "iconSrc": "talent/common_2/hundunshanghai",
+          "maxLv": 1,
+          "attr": [],
+          "affix": [],
+          "stunt": [
+            "2150000210"
+          ]
+        },
+        {
+          "id": "1005209",
+          "name": "进阶天赋",
+          "desc": "异常状态抵抗效果+10%",
+          "size": 2,
+          "tier": "进阶天赋",
+          "tierIndex": 2,
+          "icon": "🔶",
+          "iconSrc": "talent/common_2/hundunshanghai",
+          "maxLv": 3,
+          "attr": [
+            {
+              "id": "11017",
+              "value": 0.1
+            }
+          ],
+          "affix": [],
+          "stunt": []
+        },
+        {
           "id": "1005301",
           "name": "混沌开花",
           "desc": "击中时，获得混乱注能，混乱注能上限+1",
@@ -17794,8 +18157,8 @@ window.__AUTO_IMPORT_DATA__ = {
       "advanceRequireBasePoint": 3,
       "coreRequireAdvancePoint": 9,
       "coreTalentLimit": 1,
-      "total": 23,
-      "baseCount": 13,
+      "total": 24,
+      "baseCount": 14,
       "advanceCount": 7,
       "coreCount": 3,
       "points": [
@@ -18051,6 +18414,25 @@ window.__AUTO_IMPORT_DATA__ = {
           "stunt": []
         },
         {
+          "id": "1006114",
+          "name": "基础天赋",
+          "desc": "持续性技能的持续时间提高",
+          "size": 1,
+          "tier": "基础天赋",
+          "tierIndex": 1,
+          "icon": "🔶",
+          "iconSrc": "talent/common_1/chixushijian",
+          "maxLv": 9,
+          "attr": [],
+          "affix": [
+            {
+              "id": "10034",
+              "value": 0.03
+            }
+          ],
+          "stunt": []
+        },
+        {
           "id": "1006201",
           "name": "进阶天赋",
           "desc": "物理抗性上限增加1%",
@@ -18226,7 +18608,7 @@ window.__AUTO_IMPORT_DATA__ = {
         {
           "id": "1006303",
           "name": "技能加价",
-          "desc": "核心技能等级+4，魔力消耗增加30%",
+          "desc": "核心技能等级+4，魔力消耗提高30%",
           "size": 3,
           "tier": "核心天赋",
           "tierIndex": 3,
@@ -18240,7 +18622,7 @@ window.__AUTO_IMPORT_DATA__ = {
               "value": 4
             },
             {
-              "id": "10200",
+              "id": "10360",
               "value": 0.3
             }
           ],
@@ -21761,7 +22143,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "101",
       "name": "碎钻",
-      "desc": "用于抽取宠物。",
+      "desc": "散落于各地的细碎晶钻，折射着幽幽微光，是与宠兽缔结缘分时不可或缺的信物。\\n用于宠物招募。",
       "icon": "item/suizuan",
       "quality": "7",
       "itemType": "1"
@@ -21785,15 +22167,15 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "104",
       "name": "粉尘",
-      "desc": "道具分解后获得的粉末。",
-      "icon": "item/xilianshisuipian",
+      "desc": "可以在粉尘商店兑换道具\\n通过「装备 - 分解」获取",
+      "icon": "item/fenchen",
       "quality": "1",
       "itemType": "1"
     },
     {
       "id": "111",
       "name": "宠物抽卡券",
-      "desc": "凝练星光锻造的星型徽记，拥有接引生灵的力量。可消耗此道具进行福利宠物、常驻宠物招募。",
+      "desc": "凝练星光锻造的星型徽记，拥有接引生灵的力量。\\n可消耗此道具进行福利宠物、常驻宠物招募。",
       "icon": "item/chongwuchou",
       "quality": "5",
       "itemType": "1"
@@ -21809,7 +22191,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "113",
       "name": "记忆结晶",
-      "desc": "神话、稀有宠物满星转换，用于宠物商店购买。",
+      "desc": "宠物满星转换，用于商店购买。",
       "icon": "item/jiyijiejing",
       "quality": "5",
       "itemType": "1"
@@ -21833,7 +22215,7 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "169",
       "name": "改名卡",
-      "desc": "用于修改玩家昵称。",
+      "desc": "一张镌刻着「改」字与双向箭头的鎏金卡牌，握在手中便能感受到改写名字的魔力。\\n更改当前角色的昵称时消耗。",
       "icon": "item/gaimingka",
       "quality": "3",
       "itemType": "1"
@@ -21841,32 +22223,32 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "181",
       "name": "幻象装备券",
-      "desc": "可以在商店兑换幻象玩法对应传奇装备",
-      "icon": "item/xiandingshizhuangquan",
+      "desc": "可以在商店兑换幻象玩法对应传奇装备\\n通过「异界 - 幻象」玩法获取",
+      "icon": "item/huanxiangzhuangbeiquan",
       "quality": "6",
       "itemType": "1"
     },
     {
       "id": "182",
       "name": "幻象宝石券",
-      "desc": "可以在商店兑换幻象玩法对应传奇宝石",
-      "icon": "item/xiandingwuqiquan",
+      "desc": "可以在商店兑换幻象玩法对应传奇宝石\\n通过「异界 - 幻象」玩法获取",
+      "icon": "item/huanxiangbaoshiquan",
       "quality": "6",
       "itemType": "1"
     },
     {
       "id": "183",
       "name": "虚空装备券",
-      "desc": "可以在商店兑换虚空玩法对应传奇装备",
-      "icon": "item/shizhuangzhekou",
+      "desc": "可以在商店兑换虚空玩法对应传奇装备\\n通过「异界 - 虚空」玩法获取",
+      "icon": "item/xukongzhuangbeiquan",
       "quality": "6",
       "itemType": "1"
     },
     {
       "id": "184",
       "name": "虚空宝石券",
-      "desc": "可以在商店兑换虚空玩法对应传奇宝石",
-      "icon": "item/wuqizhekou",
+      "desc": "可以在商店兑换虚空玩法对应传奇宝石\\n通过「异界 - 虚空」玩法获取",
+      "icon": "item/xukongbaoshiquan",
       "quality": "6",
       "itemType": "1"
     },
@@ -21882,7 +22264,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "191",
       "name": "异界天赋点",
       "desc": "挑战异界首领-裁决骑士掉落获得，用于激活异界天赋。",
-      "icon": "item/yijietianfu1",
+      "icon": "item/yijietianfu",
       "quality": "6",
       "itemType": "1"
     },
@@ -21890,7 +22272,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "192",
       "name": "祭坛天赋点",
       "desc": "挑战异界首领-恶灵骑士掉落获得，用于激活祭坛天赋。",
-      "icon": "item/yijietianfu2",
+      "icon": "item/jitantianfu",
       "quality": "6",
       "itemType": "1"
     },
@@ -21898,7 +22280,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "193",
       "name": "幻象天赋点",
       "desc": "挑战异界首领-巨斧领主掉落获得，用于激活幻象天赋。",
-      "icon": "item/yijietianfu2",
+      "icon": "item/huanxiangtianfu",
       "quality": "6",
       "itemType": "1"
     },
@@ -21906,7 +22288,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "194",
       "name": "虚空天赋点",
       "desc": "挑战异界首领-蜘蛛女皇掉落获得，用于激活虚空天赋。",
-      "icon": "item/yijietianfu2",
+      "icon": "item/xukongtianfu",
       "quality": "6",
       "itemType": "1"
     },
@@ -22055,14 +22437,6 @@ window.__AUTO_IMPORT_DATA__ = {
       "itemType": "3"
     },
     {
-      "id": "1300",
-      "name": "解封石碎片",
-      "desc": "30个可合成1个解封石",
-      "icon": "item/jiefengshi",
-      "quality": "5",
-      "itemType": "2"
-    },
-    {
       "id": "1301",
       "name": "消磨石",
       "desc": "随机移除物品上的一条词缀",
@@ -22137,33 +22511,41 @@ window.__AUTO_IMPORT_DATA__ = {
     {
       "id": "1501",
       "name": "异界挑战之钥",
-      "desc": "击败异界关卡头目时掉落。",
-      "icon": "item/lanyaoshi",
+      "desc": "击败异界关卡头目时掉落。\\n进入「挑战首领 - 裁决骑士」的门票。",
+      "icon": "item/yijietiaozhan",
       "quality": "5",
       "itemType": "2"
     },
     {
       "id": "1502",
       "name": "祭坛挑战之钥",
-      "desc": "击败祭坛事件怪物时概率掉落。",
-      "icon": "item/ziyaoshi",
+      "desc": "击败祭坛事件怪物时概率掉落。\\n进入「挑战首领 - 恶灵骑士」的门票。",
+      "icon": "item/jitantiaozhan",
       "quality": "5",
       "itemType": "2"
     },
     {
       "id": "1503",
       "name": "幻象挑战之钥",
-      "desc": "击败幻象事件怪物时概率掉落。",
-      "icon": "item/chengyaoshi",
+      "desc": "击败幻象事件怪物时概率掉落。\\n进入「挑战首领 - 巨斧领主」的门票。",
+      "icon": "item/huanxiangtiaozhan",
       "quality": "5",
       "itemType": "2"
     },
     {
       "id": "1504",
       "name": "虚空挑战之钥",
-      "desc": "击败虚空事件怪物时概率掉落。",
-      "icon": "item/hongyaoshi",
+      "desc": "击败虚空事件怪物时概率掉落。\\n进入「挑战首领 - 蜘蛛女皇」的门票。",
+      "icon": "item/xukongtiaozhan",
       "quality": "5",
+      "itemType": "2"
+    },
+    {
+      "id": "2001",
+      "name": "神话宠物自选",
+      "desc": "可自选1个神话宠物",
+      "icon": "item/mochongzixuanhong",
+      "quality": "8",
       "itemType": "2"
     },
     {
@@ -22178,23 +22560,23 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10001",
       "name": "风险契约3",
       "desc": "进入世界3的门票",
-      "icon": "item/shenmiqiyue",
-      "quality": "1",
+      "icon": "item/fenxianqiyue3",
+      "quality": "2",
       "itemType": "2"
     },
     {
       "id": "10002",
       "name": "风险契约4",
       "desc": "进入世界4的门票",
-      "icon": "item/shenmiqiyue",
-      "quality": "1",
+      "icon": "item/fenxianqiyue4",
+      "quality": "2",
       "itemType": "2"
     },
     {
       "id": "10003",
       "name": "风险契约5",
       "desc": "进入世界5的门票",
-      "icon": "item/shenmiqiyue",
+      "icon": "item/fenxianqiyue5",
       "quality": "2",
       "itemType": "2"
     },
@@ -22202,7 +22584,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10004",
       "name": "风险契约6",
       "desc": "进入世界6的门票",
-      "icon": "item/shenmiqiyue2",
+      "icon": "item/fenxianqiyue6",
       "quality": "2",
       "itemType": "2"
     },
@@ -22210,7 +22592,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10005",
       "name": "风险契约7",
       "desc": "进入世界7的门票",
-      "icon": "item/shenmiqiyue2",
+      "icon": "item/fenxianqiyue7",
       "quality": "3",
       "itemType": "2"
     },
@@ -22218,7 +22600,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10006",
       "name": "风险契约8",
       "desc": "进入世界8的门票",
-      "icon": "item/shenmiqiyue3",
+      "icon": "item/fenxianqiyue8",
       "quality": "4",
       "itemType": "2"
     },
@@ -22226,7 +22608,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10007",
       "name": "风险契约9",
       "desc": "进入世界9的门票",
-      "icon": "item/shenmiqiyue3",
+      "icon": "item/fenxianqiyue9",
       "quality": "5",
       "itemType": "2"
     },
@@ -22234,39 +22616,15 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10008",
       "name": "风险契约10",
       "desc": "进入世界10的门票",
-      "icon": "item/shenmiqiyue4",
+      "icon": "item/fenxianqiyue10",
       "quality": "6",
-      "itemType": "2"
-    },
-    {
-      "id": "10000",
-      "name": "测试罗盘2",
-      "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/jingyanyaoshui1",
-      "quality": "7",
-      "itemType": "2"
-    },
-    {
-      "id": "10009",
-      "name": "测试罗盘3",
-      "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/jingyanyaoshui1",
-      "quality": "6",
-      "itemType": "2"
-    },
-    {
-      "id": "10010",
-      "name": "测试罗盘1",
-      "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/jingyanyaoshui1",
-      "quality": "8",
       "itemType": "2"
     },
     {
       "id": "10011",
       "name": "掉落罗盘1",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/jingyanyaoshui1",
+      "icon": "item/dllp1",
       "quality": "2",
       "itemType": "2"
     },
@@ -22274,7 +22632,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10012",
       "name": "掉落罗盘2",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/jingyanyaoshui2",
+      "icon": "item/dllp2",
       "quality": "4",
       "itemType": "2"
     },
@@ -22282,7 +22640,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10013",
       "name": "掉落罗盘3",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/jingyanyaoshui3",
+      "icon": "item/dllp3",
       "quality": "6",
       "itemType": "2"
     },
@@ -22290,7 +22648,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10014",
       "name": "士兵罗盘1",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/sblp1",
       "quality": "2",
       "itemType": "2"
     },
@@ -22298,7 +22656,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10015",
       "name": "士兵罗盘2",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/sblp2",
       "quality": "4",
       "itemType": "2"
     },
@@ -22306,7 +22664,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10016",
       "name": "士兵罗盘3",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/sblp3",
       "quality": "6",
       "itemType": "2"
     },
@@ -22314,7 +22672,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10017",
       "name": "小队罗盘1",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/xdlp1",
       "quality": "2",
       "itemType": "2"
     },
@@ -22322,7 +22680,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10018",
       "name": "小队罗盘2",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/xdlp2",
       "quality": "4",
       "itemType": "2"
     },
@@ -22330,7 +22688,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10019",
       "name": "小队罗盘3",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/xdlp3",
       "quality": "6",
       "itemType": "2"
     },
@@ -22338,7 +22696,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10020",
       "name": "精英罗盘1",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/jylp1",
       "quality": "2",
       "itemType": "2"
     },
@@ -22346,7 +22704,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10021",
       "name": "精英罗盘2",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/jylp2",
       "quality": "4",
       "itemType": "2"
     },
@@ -22354,7 +22712,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10022",
       "name": "精英罗盘3",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/jylp3",
       "quality": "6",
       "itemType": "2"
     },
@@ -22362,7 +22720,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10023",
       "name": "装备罗盘1",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/zblp1",
       "quality": "2",
       "itemType": "2"
     },
@@ -22370,7 +22728,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10024",
       "name": "装备罗盘2",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/zblp2",
       "quality": "4",
       "itemType": "2"
     },
@@ -22378,31 +22736,31 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10025",
       "name": "装备罗盘3",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/zblp3",
       "quality": "6",
       "itemType": "2"
     },
     {
       "id": "10026",
-      "name": "门票罗盘1",
+      "name": "契约罗盘1",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/qylp1",
       "quality": "2",
       "itemType": "2"
     },
     {
       "id": "10027",
-      "name": "门票罗盘2",
+      "name": "契约罗盘2",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/qylp2",
       "quality": "4",
       "itemType": "2"
     },
     {
       "id": "10028",
-      "name": "门票罗盘3",
+      "name": "契约罗盘3",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/qylp3",
       "quality": "6",
       "itemType": "2"
     },
@@ -22410,7 +22768,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10029",
       "name": "引路罗盘1",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/yllp1",
       "quality": "2",
       "itemType": "2"
     },
@@ -22418,7 +22776,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10030",
       "name": "引路罗盘2",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/yllp2",
       "quality": "4",
       "itemType": "2"
     },
@@ -22426,7 +22784,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10031",
       "name": "引路罗盘3",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/yllp3",
       "quality": "6",
       "itemType": "2"
     },
@@ -22434,7 +22792,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10032",
       "name": "保险箱罗盘1",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/bxxlp1",
       "quality": "2",
       "itemType": "2"
     },
@@ -22442,7 +22800,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10033",
       "name": "盗贼罗盘1",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/dzlp1",
       "quality": "2",
       "itemType": "2"
     },
@@ -22450,7 +22808,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10101",
       "name": "祭坛罗盘1",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/jtlp1",
       "quality": "2",
       "itemType": "2"
     },
@@ -22458,7 +22816,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10102",
       "name": "祭坛罗盘2",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/jtlp2",
       "quality": "4",
       "itemType": "2"
     },
@@ -22466,7 +22824,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10103",
       "name": "祭坛罗盘3",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/jtlp3",
       "quality": "6",
       "itemType": "2"
     },
@@ -22474,7 +22832,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10104",
       "name": "祭坛罗盘4",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/jtlp4",
       "quality": "6",
       "itemType": "2"
     },
@@ -22482,7 +22840,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10105",
       "name": "祭坛罗盘5",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/jtlp5",
       "quality": "6",
       "itemType": "2"
     },
@@ -22490,7 +22848,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10111",
       "name": "幻象罗盘1",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/hxlp1",
       "quality": "2",
       "itemType": "2"
     },
@@ -22498,7 +22856,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10112",
       "name": "幻象罗盘2",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/hxlp2",
       "quality": "4",
       "itemType": "2"
     },
@@ -22506,7 +22864,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10113",
       "name": "幻象罗盘3",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/hxlp3",
       "quality": "6",
       "itemType": "2"
     },
@@ -22514,7 +22872,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10114",
       "name": "幻象罗盘4",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/hxlp4",
       "quality": "6",
       "itemType": "2"
     },
@@ -22522,7 +22880,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10115",
       "name": "幻象罗盘5",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/hxlp5",
       "quality": "6",
       "itemType": "2"
     },
@@ -22530,7 +22888,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10121",
       "name": "虚空罗盘1",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/xklp1",
       "quality": "2",
       "itemType": "2"
     },
@@ -22538,7 +22896,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10122",
       "name": "虚空罗盘2",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/xklp2",
       "quality": "4",
       "itemType": "2"
     },
@@ -22546,7 +22904,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10123",
       "name": "虚空罗盘3",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/xklp3",
       "quality": "6",
       "itemType": "2"
     },
@@ -22554,7 +22912,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10124",
       "name": "虚空罗盘4",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/xklp4",
       "quality": "6",
       "itemType": "2"
     },
@@ -22562,7 +22920,7 @@ window.__AUTO_IMPORT_DATA__ = {
       "id": "10125",
       "name": "虚空罗盘5",
       "desc": "放入异界关卡的罗盘插槽，增加异界关卡的奖励，开启后消耗",
-      "icon": "item/point",
+      "icon": "item/xklp5",
       "quality": "6",
       "itemType": "2"
     },
@@ -22792,7 +23150,7 @@ window.__AUTO_IMPORT_DATA__ = {
     }
   ],
   "skillDisplayLevel": 1,
-  "importTime": "2026-11-30T01:52:31.704Z",
+  "importTime": "2026-12-10T12:19:38.105Z",
   "normalEquipment": [
     {
       "id": "1100101",
